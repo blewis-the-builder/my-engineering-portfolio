@@ -1,0 +1,134 @@
+NewtonianFrame N       		% Earth
+Frame B       			% Massless Spring
+RigidBody A            		% Wheel
+RigidBody C            		% Chassis
+
+%------------------------------------------------
+Variable x''			% Horizontal acceleration
+Variable y_d''			% Vertical acceleration
+Variable theta''		% Wheel's angular acceleration
+
+Constant g+ = 9.81 m/s^2	% Earth's gravitational acceleration
+Constant rW = 0.022575 m	% Wheel's radius
+Constant Ln = 0.035 m		% Natural length of spring
+Constant k = 496.77 N/m		% Stiffness of spring
+Constant h_c = 0.123825 m	% Chassis height
+Constant L_c = 0.1651 m		% 1/4 of Chassis length
+
+Specified Fc			% Horizontal control force on C
+Specified Ff			% Force of Friction
+
+%------------------------------------------------
+% Masses & Inertia
+
+A.SetMassInertia(mA = 0.00281 kg, 0, 0, Izz_A = 0.5*mA*(rW^2)) % Assumed solid circle
+
+
+C.SetMassInertia(mC = 0.322/4 kg, 0, 0, Izz_C = (1/12)*mC*((L_c^2)+(h_c^2))) % Inertia for a rectangle
+
+%------------------------------------------------
+a = L_c/2 % 			% Spring's horizontal distance from wheel to chassis 
+b = y_d - rW - h_c/2 		% Spring's vertical distance between wheel & chassis
+
+L = Sqrt(a^2+b^2)		% Spring's current length
+Ls = L - Ln 			% Spring's change in length
+phi = ATan(b/a)			% Spring's angle in relation to chassis/Earth
+
+%------------------------------------------------
+B.RotateNegativeZ(N,phi)	% Frame B's orientation in relation to N
+
+Fs = k*Ls			% Magnitude of spring force
+
+%------------------------------------------------
+A.RotateZ(N,theta)		% Wheel's rotation in relation to N
+
+Acm.Translate(No, x*Nx> + rW*Ny>) % Position vector from No to Acm
+Ccm.Translate(Acm,(y_d-rW)*Ny>)	  % Position vector from Acm to Ccm
+
+%------------------------------------------------
+Acm.AddForce(-2Fs*Bx>-Ff*Nx>) % Forces applied to wheel
+Ccm.AddForce(2Fs*Bx>+Fc*Nx>) % Forces applied to chassis
+
+System.AddForceGravity(-g*Ny>) % Gravitational force
+
+%------------------------------------------------
+RollingConstraint = x'' - rW*theta'' % Rolling constraint
+
+%------------------------------------------------
+% Dynamics with FBD (MG Road-maps)
+
+Dynamics[1] = Dot(System(A,C).GetDynamics(),Nx>)
+
+Dynamics[2] = Dot(C.GetDynamics(),Ny>)
+
+Dynamics[3] = Dot(A.GetDynamics(No),Nz>)
+
+Solve(RollingConstraint = 0, x'')
+
+FactorLinear(Dynamics, theta'', y_d'')
+
+%------------------------------------------------
+% Simulation
+
+
+Input tFinal = 5 sec
+Input tStep = 0.01 sec
+Input absError = 1.0E-07
+
+
+% External forces
+
+Input Fc = 0.02405 N
+Input Ff = 1.056 N
+
+
+
+% Initial position
+
+Input x = 0 m
+
+Input y_d = 0.08255 m
+
+Input theta = 0 rad
+
+
+
+% Initial velocity
+
+Input x' = 0 m/sec
+
+Input y_d' = 0 m/sec
+
+Input theta' = 0 rad/sec
+
+
+
+% Outputs
+
+Output t seconds
+
+Output x m
+Output x' m/sec
+Output x'' m/sec^2
+
+
+Output y_d m
+Output y_d' m/sec
+Output y_d'' m/sec^2
+
+
+Output theta degrees
+Output theta' deg/sec
+
+
+% Suspension values
+
+Output phi degrees
+
+Output Ls m
+
+Output Fs N
+
+
+
+ODE()

@@ -1,0 +1,338 @@
+<!-- Add the scoped CSS below to your existing <style> section. -->
+<style>
+/* Automated Braille Printer — project-specific styles */
+#detail-braille-printer h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--garnet);
+  font-size: 1rem;
+  margin: 1.6rem 0 .65rem;
+}
+#detail-braille-printer .braille-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.25rem 0 1.75rem;
+  align-items: start;
+}
+#detail-braille-printer figure { margin: 1.25rem 0; min-width: 0; }
+#detail-braille-printer .braille-photo-grid figure { margin: 0; }
+#detail-braille-printer figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #C8BBC0;
+  border-radius: 8px;
+  background: #fff;
+}
+#detail-braille-printer .braille-photo-grid img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f4f1f2;
+}
+#detail-braille-printer figcaption {
+  margin: .65rem 0 0;
+  font-size: .85rem;
+  color: var(--gray-700);
+  line-height: 1.65;
+}
+#detail-braille-printer figcaption strong {
+  display: block;
+  color: var(--garnet);
+  margin-bottom: .25rem;
+}
+#detail-braille-printer .braille-feature { max-width: 680px; margin: 1.5rem auto; }
+#detail-braille-printer .braille-feature video {
+  display: block; width: 100%; max-width: 600px; height: auto;
+  margin: 0 auto; border-radius: 8px; border: 1px solid #C8BBC0;
+}
+#detail-braille-printer .braille-table-wrap {
+  margin: 1rem 0 1.5rem; overflow-x: auto;
+  border: 1px solid #C8BBC0; border-radius: 8px;
+}
+#detail-braille-printer .braille-table {
+  width: 100%; border-collapse: collapse; font-size: .88rem;
+  color: var(--gray-700);
+}
+#detail-braille-printer .braille-table th {
+  background: var(--garnet); color: white; text-align: left;
+  font-weight: 600;
+}
+#detail-braille-printer .braille-table th,
+#detail-braille-printer .braille-table td {
+  padding: .75rem .85rem; vertical-align: top; border-bottom: 1px solid #e5dce0;
+}
+#detail-braille-printer .braille-table tbody tr:nth-child(even) { background: #f8f5f6; }
+#detail-braille-printer .braille-table tr:last-child td { border-bottom: 0; }
+#detail-braille-printer .braille-code {
+  display: block; background: #272127; color: #f9f4f6;
+  padding: 1rem 1.2rem; border-radius: 8px; overflow: auto;
+  font: .82rem/1.65 Consolas, monospace; margin: .8rem 0 1.4rem;
+  max-width: 100%;
+}
+#detail-braille-printer .braille-links {
+  display: flex; flex-wrap: wrap; gap: .6rem; margin: .8rem 0 1.5rem;
+}
+#detail-braille-printer .braille-links a {
+  display: inline-block; color: var(--garnet); border: 1px solid #C8BBC0;
+  padding: .55rem .8rem; border-radius: 6px; font-weight: 600;
+  font-size: .84rem; text-decoration: none;
+  overflow-wrap: anywhere;
+}
+#detail-braille-printer .braille-links a:hover { background: #f3e8eb; }
+#detail-braille-printer .braille-links a:focus-visible,
+#detail-braille-printer figure a:focus-visible {
+  outline: 2px solid var(--garnet); outline-offset: 3px;
+}
+#detail-braille-printer .braille-note {
+  font-size: .87rem; padding: .85rem 1rem; border-left: 3px solid var(--gold);
+  background: #f8f5f6; border-radius: 0 6px 6px 0;
+}
+@media (max-width: 600px) {
+  #detail-braille-printer .braille-photo-grid { grid-template-columns: 1fr; }
+  #detail-braille-printer .braille-table th,
+  #detail-braille-printer .braille-table td { padding: .65rem; }
+  #detail-braille-printer .braille-table { font-size: .8rem; }
+}
+</style>
+
+<!-- Replace only the current detail-body inside id="detail-braille-printer" with the following. -->
+  <div class="detail-body">
+
+    <h3>Problem Statement</h3>
+    <p>
+      Braille provides a tactile means of accessing written information for people who are blind or have low vision.
+      The engineering challenge was to develop an <strong>automated Braille embosser</strong> capable of converting
+      text into a sequence of raised dots on paper. This required coordinated motion of an embossing head and
+      paper-feed mechanism, accurate dot placement, and integration of electronic controls.
+    </p>
+
+    <h3>Project Motivation</h3>
+    <p>
+      Developed as a team project for our Mechatronics course, the printer explored how mechanical design,
+      electronics, and embedded programming can be combined to address an accessibility need.
+      Our goal was to apply principles of <strong>electromechanical system integration, motor control,
+      sensor feedback, and digital logic</strong> to a physical assistive technology prototype.
+    </p>
+
+    <h3>Target Audience</h3>
+    <p>
+      The intended application is accessible written communication for <strong>people who are blind or have low vision</strong>.
+      The project also demonstrates a mechatronic approach to Braille production for engineering students and
+      organizations interested in assistive technology. It is an educational prototype rather than a validated
+      commercial Braille printer.
+    </p>
+
+    <h3>Design, Analysis, and Testing</h3>
+
+    <h4>Mechanical Design and CAD</h4>
+    <p>
+      The printer uses a belt-driven translating carriage, parallel guide rods, a paper-feed mechanism,
+      and a solenoid-actuated embossing head. Two stepper motors provide the X-axis carriage motion and
+      Y-axis paper movement required to position each dot. The mechanical layout supports an enclosure
+      for the electronics and a front-mounted user interface.
+    </p>
+    <p>
+      The CAD archive includes a printer base model and an externally sourced Braille printer design
+      from GrabCAD retained in the project archive. The base geometry includes mounting features and openings
+      for integrating the mechanical and electronic components.
+    </p>
+
+    <figure class="braille-feature">
+      <img src="Images/Braille Printer/base-stl.png"
+           alt="Isometric rendering of the printer base STL, showing the sidewalls, mounting holes, and front-panel openings"
+           loading="lazy">
+      <figcaption>
+        <strong>Figure 1: Printer Base CAD Model.</strong>
+        Isometric rendering of the supplied STL geometry showing the base structure, mounting features,
+        and openings for component integration.
+      </figcaption>
+    </figure>
+
+    <h4>Hardware Selection and System Architecture</h4>
+    <p>
+      An <strong>Arduino Mega 2560</strong> coordinates the motor movement, paper and home-position sensors,
+      solenoid actuation, and user-interface outputs. The following table summarizes the key hardware
+      documented in the project files.
+    </p>
+
+    <div class="braille-table-wrap">
+      <table class="braille-table">
+        <thead><tr><th scope="col">Component</th><th scope="col">Function</th></tr></thead>
+        <tbody>
+          <tr><td>Arduino Mega 2560</td><td>Embedded controller for motion, sensing, and state management.</td></tr>
+          <tr><td>NEMA 17 stepper motors</td><td>Translate the embossing carriage along X and advance the paper along Y.</td></tr>
+          <tr><td>GT2 belts, pulleys, guide rods and linear bearings</td><td>Transmit motor movement and guide the carriage.</td></tr>
+          <tr><td>12 V push-pull solenoid</td><td>Actuates the embossing mechanism at the selected dot location.</td></tr>
+          <tr><td>MOSFET and flyback diode</td><td>Switch the solenoid coil and provide a path for inductive current at turn-off.</td></tr>
+          <tr><td>Reflective infrared and break-beam sensors</td><td>Detect paper; a reflective sensor also serves as an X-axis homing input in the integrated firmware.</td></tr>
+          <tr><td>Hall effect sensor</td><td>Provides a magnetic reference for Y-axis homing.</td></tr>
+          <tr><td>128 &times; 64 OLED, LEDs and push buttons</td><td>Provide operating-state feedback and controls for feeding, starting, pausing and stopping.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4>Electrical Design and Schematics</h4>
+    <p>
+      The electrical design was documented in EasyEDA using separate diagrams for the sensing and display
+      circuitry and the motor, solenoid, and operator-control circuitry. These schematics illustrate the
+      division between low-voltage control signals and externally powered actuation.
+      Select either schematic to open its full-resolution PDF.
+    </p>
+
+    <figure>
+      <a href="Documents/Braille Printer/sensors-and-display.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="Images/Braille Printer/sensors-and-display.png"
+             alt="Electrical schematic connecting the Arduino Mega to reflective optical sensors, Hall effect sensor, and OLED module"
+             loading="lazy">
+      </a>
+      <figcaption>
+        <strong>Figure 2: Sensor and OLED Display Schematic.</strong>
+        Arduino Mega connections for the reflective optical sensors, magnetic Hall sensor, and I2C OLED module.
+      </figcaption>
+    </figure>
+
+    <figure>
+      <a href="Documents/Braille Printer/motors-solenoid-and-controls.pdf" target="_blank" rel="noopener noreferrer">
+        <img src="Images/Braille Printer/motors-solenoid-and-controls.png"
+             alt="Electrical schematic of Arduino Mega with X- and Y-direction stepper motors, solenoid MOSFET circuit, LEDs and buttons"
+             loading="lazy">
+      </a>
+      <figcaption>
+        <strong>Figure 3: Motor, Solenoid, and User-Control Schematic.</strong>
+        Circuit diagram showing the two motor interfaces, MOSFET-switched solenoid and diode,
+        status LEDs, and operator push buttons.
+      </figcaption>
+    </figure>
+
+    <h4>Arduino Programming and Braille Encoding</h4>
+    <p>
+      The printer's firmware represents each letter as a six-bit pattern corresponding to the
+      six possible dot locations in a Braille cell. Text is received through serial communication,
+      translated into these patterns, and processed one character at a time. The program positions
+      the stepper motors and triggers the solenoid only at the selected dots.
+    </p>
+    <p>
+      The archived integrated firmware (version 2.4) defines five operating states:
+      <strong>initializing, feeding, running, paused, and stopped</strong>.
+      It also includes sensor-based homing, OLED status updates, LED indicators, and button-driven state changes.
+    </p>
+
+    <div class="braille-table-wrap">
+      <table class="braille-table">
+        <thead><tr><th scope="col">Programmed parameter</th><th scope="col">Design value</th></tr></thead>
+        <tbody>
+          <tr><td>Grid capacity</td><td>9 rows &times; 12 columns (108 cells)</td></tr>
+          <tr><td>Nominal dot spacing</td><td>2.5 mm (13 programmed steps)</td></tr>
+          <tr><td>Nominal horizontal cell spacing</td><td>6.0 mm (31 programmed steps)</td></tr>
+          <tr><td>Nominal vertical cell spacing</td><td>10.0 mm (52 programmed steps)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="braille-note">
+      These values describe the intended layout and firmware calibration, not measured dot accuracy
+      or verified production capacity.
+    </p>
+
+    <p>
+      The following excerpt illustrates the firmware's letter-to-pattern conversion. The complete
+      archived program is available in Supporting Resources and References.
+    </p>
+    <pre class="braille-code"><code>unsigned char translateChar(char c) {
+  if (c &gt;= 'a' &amp;&amp; c &lt;= 'z') return brailleAlpha[c - 'a'];
+  if (c &gt;= 'A' &amp;&amp; c &lt;= 'Z') return brailleAlpha[c - 'A'];
+  return 0x00;
+}</code></pre>
+    <p>
+      This implementation maps alphabetic characters to dot patterns; full Braille transcription,
+      punctuation, capitalization markers, and conformance with Braille specifications were not established
+      by the archived code.
+    </p>
+
+    <h4>System Integration and Testing</h4>
+    <p>
+      Integration brought the mechanical carriage, paper-feed system, sensors, display, and buttons
+      together on a laboratory test bench. The development files include separate component sketches
+      and progressively integrated firmware versions for motor movement, solenoid control, sensing,
+      display feedback, and the printing sequence.
+    </p>
+    <p>
+      The primary technical considerations were aligning the embossing head with the paper, coordinating
+      X/Y motion, detecting home positions, and maintaining consistent dot placement. The archived demonstration
+      documents operation of the assembled prototype; quantitative embossing accuracy and tactile readability
+      have not been documented in the available materials.
+    </p>
+
+    <h3>Final Design</h3>
+    <p>
+      The completed laboratory prototype integrates a translating embossing carriage, paper-feed rollers,
+      a structural enclosure, and a front-mounted OLED interface with two operator buttons.
+      The photographs and demonstration below document the physical assembly and its operation.
+    </p>
+
+    <h4>Project Photographs</h4>
+    <div class="braille-photo-grid">
+      <figure>
+        <img src="Images/Braille Printer/prototype-front.jpg"
+             alt="Front view of assembled Braille printer with OLED screen, buttons, red supports, and carriage"
+             loading="lazy">
+        <figcaption>
+          <strong>Figure 4: Front View of the Automated Braille Printer.</strong>
+          Assembled prototype on the test bench showing the front-mounted OLED display, operator buttons,
+          linear guide rods, and embossing carriage.
+        </figcaption>
+      </figure>
+      <figure>
+        <img src="Images/Braille Printer/prototype-isometric.jpg"
+             alt="Oblique view of assembled Braille printer showing paper path, belt-driven carriage, and guide rods"
+             loading="lazy">
+        <figcaption>
+          <strong>Figure 5: Final Mechanical Assembly.</strong>
+          Three-quarter view showing the belt-driven carriage, paper-feed rollers, parallel guide rods,
+          and structural supports.
+        </figcaption>
+      </figure>
+    </div>
+
+    <h4>Prototype Demonstration</h4>
+    <figure class="braille-feature">
+      <video controls preload="metadata" playsinline
+             poster="Images/Braille Printer/demo-poster.jpg">
+        <source src="Images/Braille Printer/prototype-demo.mp4" type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+      <figcaption>
+        <strong>Video 1: Automated Braille Printer Demonstration.</strong>
+        Laboratory demonstration showing the assembled prototype, movement of its carriage,
+        and the front-panel status display during operation.
+      </figcaption>
+    </figure>
+
+    <h3>Supporting Resources and References</h3>
+
+    <h4>Electrical Schematics</h4>
+    <p>Full-resolution project schematics for further examination of the electrical system.</p>
+    <div class="braille-links">
+      <a href="Documents/Braille Printer/sensors-and-display.pdf#view=Fit" target="_blank" rel="noopener noreferrer">Sensor and OLED Schematic (PDF)</a>
+      <a href="Documents/Braille Printer/motors-solenoid-and-controls.pdf#view=Fit" target="_blank" rel="noopener noreferrer">Actuation and Controls Schematic (PDF)</a>
+    </div>
+
+    <h4>Arduino Source Code</h4>
+    <p>
+      The project archive includes two integrated firmware revisions. Version 2.4 contains the most
+      comprehensive printing and peripheral-control logic in the archive, although the exact version
+      loaded during the final test has not been independently confirmed.
+    </p>
+    <div class="braille-links">
+      <a href="Documents/Braille Printer/finalY.ino" download>Integrated Firmware v2.4 (.ino)</a>
+      <a href="Documents/Braille Printer/finalx.ino" download>Earlier Prototype Firmware v1.5 (.ino)</a>
+    </div>
+
+    <h4>CAD and Hardware Documentation</h4>
+    <p>
+      The base model rendering above was generated from the SolidWorks-exported STL in the project archive.
+      The archive also contains third-party GrabCAD CAD files; the original creator and model license
+      have not yet been verified. The component table above summarizes the project's hardware documentation.
+    </p>
+
+  </div>

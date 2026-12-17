@@ -610,11 +610,14 @@
 <h4>Educational Presentation</h4>
 
 <p>
-  The following presentation documents the educational
-  activities, electronic components, Arduino programming,
-  and prototype development.
+  The following presentation documents the educational activities, 
+  electronic components, Arduino programming, and prototype development
+  undertaken throughout the project. At the conclusion of the summer program,
+  students delivered this presentation during the End-of-Summer Showcase,
+  demonstrating their understanding of brain anatomy, sensor technology, 
+  and electronic systems to an audience of parents, peers, instructors, and staff.
 </p>
-
+<br>
 <iframe
   src="Documents/Biomechatronic Brain/The Programmable Brain - YET.pdf#view=Fit"
   title="Biomechatronic Brain Educational Presentation"
@@ -629,240 +632,5598 @@
 
 </div>
 
+
+
+
+
+
+
+
+
+
+
+
 <!-- ========================================== -->
 <!-- 02: SPRING-ASSISTED ACTIVE SUSPENSION -->
 <!-- ========================================== -->
+
 <div class="detail-page" id="detail-active-suspension">
+
   <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
-    <span class="detail-title-bar">Spring-Assisted Active Suspension</span>
+    <button class="detail-back" onclick="closeDetail()">
+      ← Back to Portfolio
+    </button>
+
+    <span class="detail-title-bar">
+      Spring-Assisted Active Suspension
+    </span>
+
     <div class="detail-nav-arrows">
-      <a class="detail-arrow-btn" onclick="openDetail('detail-biomech-brain')">← Prev</a>
-      <a class="detail-arrow-btn" onclick="openDetail('detail-braille-printer')">Next →</a>
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-biomech-brain')">
+        ← Prev
+      </a>
+
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-braille-printer')">
+        Next →
+      </a>
     </div>
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
+
       <span class="detail-badge">Dynamic Systems</span>
-      <div class="detail-name">Spring-Assisted Active Suspension</div>
-      <div class="detail-meta">Dynamics I · Jul 2026 – Aug 2026</div>
-      <div class="detail-chip-row">
-        <span class="detail-chip">Dynamics</span><span class="detail-chip">MATLAB</span><span class="detail-chip">Mechanical Design</span>
+
+      <div class="detail-name">
+        Spring-Assisted Active Suspension
       </div>
+
+      <div class="detail-meta">
+        Dynamics I · Jul 2026 – Aug 2026
+      </div>
+
+      <div class="detail-chip-row">
+        <span class="detail-chip">Dynamics</span>
+        <span class="detail-chip">MATLAB</span>
+        <span class="detail-chip">Mechanical Design</span>
+        <span class="detail-chip">Experimental Testing</span>
+      </div>
+
     </div>
   </div>
+
   <div class="detail-body">
-    <h3>Project Overview</h3>
-    <p>Analyzed and modeled a spring-assisted active suspension system for dynamic load damping and vibration isolation.</p>
+
+
+    <!-- ========================================== -->
+    <!-- 1. PROBLEM STATEMENT -->
+    <!-- ========================================== -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      Vehicle suspension systems accommodate relative motion
+      between the chassis and wheels, influencing the vertical
+      position of the vehicle body during operation.
+      Understanding these changes is important for evaluating
+      suspension behavior and vehicle dynamics.
+    </p>
+
+    <p>
+      Our project investigated the following research question:
+    </p>
+
+    <p>
+      <strong>
+        What is the measurable change in the chassis height
+        as the car undergoes translational motion?
+      </strong>
+    </p>
+
+    <p>
+      To investigate this question, our team constructed a
+      spring-assisted K'NEX vehicle, characterized its geometry
+      and mass, conducted physical motion tests, and developed
+      a computational model in MATLAB.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 2. PROJECT MOTIVATION -->
+    <!-- ========================================== -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      As part of our Dynamics I course, our team sought to
+      apply principles of <strong>translational and rotational
+      motion, rigid-body dynamics, spring forces, and numerical
+      integration</strong> to a physical vehicle model.
+    </p>
+
+    <p>
+      The project provided an opportunity to connect theoretical
+      engineering concepts with physical prototyping,
+      experimental measurements, and computational analysis.
+      It also emphasized the importance of mathematical
+      assumptions and experimental validation when evaluating
+      mechanical systems.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 3. TARGET AUDIENCE -->
+    <!-- ========================================== -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      This project is intended for mechanical engineering
+      students, educators, and engineers interested in
+      <strong>automotive suspension systems, vehicle dynamics,
+      and computational modeling.</strong>
+    </p>
+
+    <p>
+      The scaled prototype serves as an educational platform
+      for investigating mechanical response and understanding
+      the relationship between physical measurements and
+      numerical models.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 4. DESIGN, ANALYSIS, AND TESTING -->
+    <!-- ========================================== -->
+
+    <h3>Design, Analysis, and Testing</h3>
+
+
+    <!-- MECHANICAL DESIGN -->
+
+    <h4>Mechanical Design and Prototype Construction</h4>
+
+    <p>
+      The vehicle was assembled using K'NEX rods, connectors,
+      wheels, and spring-supported linkages. The springs were
+      positioned between the wheel assemblies and chassis
+      to accommodate relative vertical motion.
+    </p>
+
+    <figure>
+
+      <img
+        src="Images/Spring Assisted Suspension/Spring_Configuration.webp"
+        alt="Initial spring-supported suspension assembly"
+        loading="lazy"
+        style="width:100%; max-width:420px;
+               display:block; margin:1.5rem auto;
+               border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 1: Initial Suspension Assembly.</strong><br>
+        Early-stage wheel and chassis assembly demonstrating
+        the spring-supported linkages and modular structural
+        design.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DIMENSIONAL MEASUREMENTS -->
+
+    <h4>Dimensional and Mass Characterization</h4>
+
+    <p>
+      Physical measurements were collected using digital
+      calipers, a ruler, and a laboratory scale. These
+      measurements documented the geometry and mass of
+      the prototype and informed the development of the
+      mathematical model.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Spring Assisted Suspension/Caliper.webp"
+          alt="Dimensional measurement using digital calipers"
+          loading="lazy"
+          style="width:100%; aspect-ratio:4/3;
+                 object-fit:contain; background:#FFFFFF;
+                 border-radius:8px;
+                 border:none;">
+
+        <figcaption>
+          <strong>Figure 2: Dimensional Measurement.</strong><br>
+          Digital calipers were used to characterize the
+          dimensions of the prototype. The measurement
+          displayed is 75.53 mm.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Spring Assisted Suspension/Chassis_Height.webp"
+          alt="Chassis positioned beside a vertical ruler"
+          loading="lazy"
+          style="width:100%; aspect-ratio:4/3;
+                 object-fit:contain; background:#FFFFFF;
+                 border-radius:8px;
+                 border:none;">
+
+        <figcaption>
+          <strong>Figure 3: Chassis Height Measurement.</strong><br>
+          A stationary vertical ruler was positioned alongside
+          the vehicle to provide a visual reference for changes
+          in chassis height during translational motion.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Spring Assisted Suspension/Mass.webp"
+          alt="Vehicle prototype positioned on a laboratory scale"
+          loading="lazy"
+          style="width:100%; aspect-ratio:4/3;
+                 object-fit:contain; background:#FFFFFF;
+                 border-radius:8px;
+                 border:none;">
+
+        <figcaption>
+          <strong>Figure 4: Prototype Mass Characterization.</strong><br>
+          The photographed vehicle assembly recorded a mass
+          of 0.2980 kg using an OHAUS laboratory scale.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Spring Assisted Suspension/Model_Development.webp"
+          alt="Development of the mathematical suspension model"
+          loading="lazy"
+          style="width:100%; aspect-ratio:4/3;
+                 object-fit:contain; background:#FFFFFF;
+                 border-radius:8px;
+                 border:none;">
+
+        <figcaption>
+          <strong>Figure 5: Mathematical Model Development.</strong><br>
+          Development of an earlier dynamic model incorporating
+          geometric parameters, mass properties, and motion
+          variables.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- FREE-BODY DIAGRAMS -->
+
+    <h4>System Geometry and Free-Body Diagrams</h4>
+
+    <p>
+      Our team developed a simplified <strong>quarter-vehicle
+      model</strong> and constructed free-body diagrams to
+      establish system boundaries, identify the forces acting
+      on the chassis and wheel, and formulate the governing
+      equations of motion.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <a href="Images/Spring Assisted Suspension/FBD_Geometry.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Spring Assisted Suspension/FBD_Geometry.png"
+            alt="System geometry and coordinate definitions"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain; background:#1D1D1A;
+                   border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 6: System Geometry.</strong><br>
+          Original system geometry identifying the chassis,
+          wheel, inclined springs, and coordinate definitions
+          for translational and rotational motion.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/Spring Assisted Suspension/FBD_Complete_System.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Spring Assisted Suspension/FBD_Complete_System.png"
+            alt="Complete system free-body diagram"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain; background:#1D1D1A;
+                   border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 7: Complete System Free-Body Diagram.</strong><br>
+          Combined system diagram illustrating the applied
+          horizontal force, gravitational forces, normal
+          reaction, and friction.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/Spring Assisted Suspension/FBD_Chassis.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Spring Assisted Suspension/FBD_Chassis.png"
+            alt="Chassis free-body diagram"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain; background:#1D1D1A;
+                   border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 8: Chassis Free-Body Diagram.</strong><br>
+          Isolated chassis showing the applied horizontal force,
+          gravitational force, and forces transmitted through
+          the two springs.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/Spring Assisted Suspension/FBD_Wheel.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Spring Assisted Suspension/FBD_Wheel.png"
+            alt="Wheel free-body diagram"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain; background:#1D1D1A;
+                   border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 9: Wheel Free-Body Diagram.</strong><br>
+          Isolated wheel illustrating spring forces,
+          gravitational force, friction, and the ground
+          normal reaction.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <p style="font-size:0.9rem;">
+      Select any diagram to view it at a larger size.
+    </p>
+
+
+    <!-- MATHEMATICAL MODELING -->
+
+    <h4>Mathematical Modeling and MATLAB Implementation</h4>
+
+    <p>
+      The MATLAB model represents the motion of a spring-supported
+      chassis and rolling wheel using a system of ordinary
+      differential equations.
+    </p>
+
+    <p>
+      The model incorporates six state variables:
+    </p>
+
+    <ul>
+      <li>Horizontal position</li>
+      <li>Horizontal velocity</li>
+      <li>Vertical chassis-center position</li>
+      <li>Vertical chassis-center velocity</li>
+      <li>Wheel angular position</li>
+      <li>Wheel angular velocity</li>
+    </ul>
+
+    <p>
+      The primary response variable is the change in chassis
+      height relative to its initial position:
+    </p>
+
+    <p style="text-align:center; font-size:1.2rem;
+              margin:1.5rem auto;">
+
+      <strong>
+        &Delta;h(t) = y<sub>d</sub>(t) &minus; y<sub>d</sub>(0)
+      </strong>
+
+    </p>
+
+    <p>
+      The following equations represent the vertical and
+      horizontal force balances implemented in the MATLAB model.
+    </p>
+
+    <p style="text-align:center; font-size:1.15rem;">
+      <strong>
+        m<sub>C</sub> ÿ<sub>d</sub> =
+        F<sub>spring,y</sub> + F<sub>stop</sub>
+        &minus; m<sub>C</sub>g
+      </strong>
+    </p>
+
+    <p style="text-align:center; font-size:1.15rem;">
+      <strong>
+        m<sub>C</sub> ẍ = F<sub>C</sub>
+      </strong>
+    </p>
+
+
+    <!-- SIMULATION PARAMETERS -->
+
+    <h4>Simulation Parameters</h4>
+
+    <p>
+      The following parameters were obtained from the MATLAB
+      system parameters and equations of motion files.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    text-align:left;">
+
+        <thead>
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:10px;">Parameter</th>
+            <th style="padding:10px;">Model Value</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Chassis Mass</td>
+            <td style="padding:10px;">0.322 kg</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Wheel Radius</td>
+            <td style="padding:10px;">22.575 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Natural Spring Length</td>
+            <td style="padding:10px;">35 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Spring Stiffness</td>
+            <td style="padding:10px;">293.44 N/m</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Chassis Body Height</td>
+            <td style="padding:10px;">123.825 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Spring Attachment Offset</td>
+            <td style="padding:10px;">23.9 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Prescribed Horizontal Force</td>
+            <td style="padding:10px;">0.02405 N</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Simulation Duration</td>
+            <td style="padding:10px;">2 seconds</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      These values correspond to the supplied MATLAB
+      implementation. Earlier modeling files and physical
+      measurements contain different parameter values.
+    </p>
+
+
+    <!-- MATLAB SOURCE CODE -->
+
+    <h4>MATLAB Source Code</h4>
+
+    <p>
+      The main MATLAB program loads the system parameters,
+      establishes the initial conditions, and solves the
+      equations of motion using the <strong>ode45</strong>
+      numerical integration function.
+    </p>
+
+    <pre style="background:#F6F4F5;
+                color:#292329;
+                padding:1rem;
+                border-radius:8px;
+                border:1px solid #C8BBC0;
+                overflow-x:auto;
+                font-size:0.85rem;"><code>% Excerpt from suspensionMain.m
+
+params = suspensionParams();
+
+% Initial Conditions
+
+x0 = 0;
+dx0 = 0;
+yd0 = 0.035*sind(47) + params.rW + params.h_c/2;
+dyd0 = 0;
+theta0 = 0;
+dtheta0 = 0;
+
+q0 = [x0; dx0; yd0; dyd0; theta0; dtheta0];
+
+% Simulation
+
+tspan = [0 2];
+
+[t,q] = ode45(@(t,q)suspensionEOM(t,q,params), ...
+              tspan, q0);</code></pre>
+
+    <p>
+      The complete MATLAB source files are available in
+      Supporting Resources and References.
+    </p>
+
+
+    <!-- EXPERIMENTAL TESTING -->
+
+    <h4>Experimental Testing</h4>
+
+    <p>
+      The prototype was translated across a laboratory test
+      surface while carrying an additional load. A stationary
+      vertical ruler provided a visual reference for observing
+      changes in the chassis height during motion.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <video controls preload="metadata" playsinline
+               style="width:100%; max-width:300px;
+                      display:block; margin:1rem auto;
+                      border-radius:8px;">
+
+          <source
+            src="Videos/Spring Assisted Suspension/Test_1.mp4"
+            type="video/mp4">
+
+          Your browser does not support HTML5 video.
+
+        </video>
+
+        <figcaption>
+          <strong>Video 1: Translational Motion Test.</strong><br>
+          Side-view recording of the loaded vehicle moving
+          past the stationary measurement reference.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <video controls preload="metadata" playsinline
+               style="width:100%; max-width:300px;
+                      display:block; margin:1rem auto;
+                      border-radius:8px;">
+
+          <source
+            src="Videos/Spring Assisted Suspension/Test_2.mp4"
+            type="video/mp4">
+
+          Your browser does not support HTML5 video.
+
+        </video>
+
+        <figcaption>
+          <strong>Video 2: Additional Suspension Test.</strong><br>
+          Additional experimental recording documenting
+          the vehicle's translational motion and the
+          response of the spring-supported chassis.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- ORIGINAL MATLAB RESULTS -->
+
+    <h4>Original MATLAB Simulation Results</h4>
+
+    <p>
+      Our original MATLAB simulation investigated the dynamic
+      response of the quarter-vehicle model over a period of
+      two seconds.
+    </p>
+
+    <p>
+      The chassis-center height oscillated between approximately
+      0.080 m and 0.110 m, corresponding to a predicted change
+      in chassis height of approximately <strong>30 mm.</strong>
+    </p>
+
+    <figure>
+
+      <a href="Images/Spring Assisted Suspension/Original_MATLAB_Plots.png"
+         target="_blank" rel="noopener noreferrer">
+
+        <img
+          src="Images/Spring Assisted Suspension/Original_MATLAB_Plots.png"
+          alt="Original MATLAB dynamics simulation plots"
+          loading="lazy"
+          style="width:100%; max-width:850px;
+                 display:block; margin:1.5rem auto;
+                 border-radius:8px;
+                 border:1px solid #C8BBC0;">
+
+      </a>
+
+      <figcaption>
+        <strong>Figure 10: Original MATLAB Simulation Results.</strong><br>
+        Original plots from our group presentation illustrating
+        vertical displacement, vertical acceleration,
+        horizontal velocity, and horizontal acceleration.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- SUPPLEMENTARY NUMERICAL ANALYSIS -->
+
+    <h4>Supplementary Numerical Analysis</h4>
+
+    <p>
+      The MATLAB equations were independently reconstructed
+      and integrated numerically to further investigate the
+      predicted change in chassis height.
+    </p>
+
+    <p>
+      The reconstructed model produced a similar displacement
+      range to the original simulation, although the oscillation
+      timing and acceleration peaks differed.
+    </p>
+
+    <figure>
+
+      <img
+        src="Images/Spring Assisted Suspension/Chassis_Height_Plot.png"
+        alt="Predicted change in chassis height over time"
+        loading="lazy"
+        style="width:100%; max-width:800px;
+               display:block; margin:1.5rem auto;
+               border-radius:8px;
+               border:1px solid #C8BBC0;">
+
+      <figcaption>
+        <strong>Figure 11: Predicted Change in Chassis Height.</strong><br>
+        Reconstructed numerical response showing a maximum
+        downward displacement of approximately 30.50 mm
+        relative to the initial chassis-center position.
+      </figcaption>
+
+    </figure>
+
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    text-align:left;">
+
+        <thead>
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:10px;">Simulated Response</th>
+            <th style="padding:10px;">Value</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Initial Chassis-Center Height</td>
+            <td style="padding:10px;">110.08 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Minimum Chassis-Center Height</td>
+            <td style="padding:10px;">79.58 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">
+              <strong>Maximum Downward Displacement</strong>
+            </td>
+            <td style="padding:10px;">
+              <strong>30.50 mm</strong>
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Horizontal Displacement at 2 s</td>
+            <td style="padding:10px;">149.38 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Horizontal Velocity at 2 s</td>
+            <td style="padding:10px;">0.149 m/s</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Horizontal Acceleration</td>
+            <td style="padding:10px;">0.0747 m/s²</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <figure>
+
+      <img
+        src="Images/Spring Assisted Suspension/Dynamics_Plots.png"
+        alt="Reconstructed dynamic response plots"
+        loading="lazy"
+        style="width:100%; max-width:850px;
+               display:block; margin:1.5rem auto;
+               border-radius:8px;
+               border:1px solid #C8BBC0;">
+
+      <figcaption>
+        <strong>Figure 12: Reconstructed Dynamic Response Plots.</strong><br>
+        Numerical reconstruction of the chassis-center height,
+        vertical acceleration, horizontal velocity, and
+        horizontal acceleration.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- MATHEMATICAL MODEL ANIMATION -->
+
+    <h4>Dynamic Model Animation</h4>
+
+    <figure>
+
+      <video controls preload="metadata" playsinline
+             style="width:100%; max-width:650px;
+                    display:block; margin:1.5rem auto;
+                    border-radius:8px;">
+
+        <source
+          src="Videos/Spring Assisted Suspension/Model_Animation.mp4"
+          type="video/mp4">
+
+        Your browser does not support HTML5 video.
+
+      </video>
+
+      <figcaption>
+        <strong>Video 3: Numerical Suspension Model Animation.</strong><br>
+        Reconstructed animation of the MATLAB equations
+        illustrating the rolling wheel, spring geometry,
+        translational motion, and corresponding change
+        in chassis height on flat ground.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- RESULTS AND DISCUSSION -->
+
+    <h4>Results and Discussion</h4>
+
+    <p>
+      The computational model predicted repeated vertical
+      chassis oscillations while the vehicle underwent
+      horizontal translation.
+    </p>
+
+    <p>
+      However, the supplied equations do not directly couple
+      horizontal acceleration with vertical chassis motion
+      and do not incorporate a damping term.
+    </p>
+
+    <p>
+      Consequently, the predicted change in chassis height
+      represents the simulated response to the model's
+      initial conditions, gravitational forces, spring forces,
+      and compression stop. Further experimental measurements
+      would be required to establish the relationship between
+      translational motion and vertical chassis displacement.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 5. FINAL DESIGN -->
+    <!-- ========================================== -->
+
+    <h3>Final Design</h3>
+
+    <p>
+      The completed prototype consisted of a four-wheel
+      K'NEX vehicle incorporating a modular chassis and
+      spring-supported wheel assemblies.
+    </p>
+
+    <p>
+      The prototype provided a physical platform for
+      dimensional characterization, translational motion
+      testing, and comparison with a simplified computational
+      suspension model.
+    </p>
+
+    <figure>
+
+      <img
+        src="Images/Spring Assisted Suspension/Final_Assembly.webp"
+        alt="Completed spring-assisted suspension vehicle"
+        loading="lazy"
+        style="width:100%; max-width:750px;
+               display:block; margin:1.5rem auto;
+               border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 13: Final Spring-Assisted Suspension Prototype.</strong><br>
+        Completed vehicle assembly illustrating the chassis,
+        wheel assemblies, and integrated spring-supported
+        linkages used for experimental testing.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- FINAL RESULTS AND TAKEAWAYS -->
+
+    <h4>Final Results and Project Takeaways</h4>
+
+    <p>
+      Our original MATLAB simulation predicted a vertical
+      chassis-height range of approximately <strong>30 mm.</strong>
+      The project demonstrated the importance of combining
+      physical prototyping, mathematical modeling, and
+      experimental testing when evaluating dynamic systems.
+      The experimental chassis displacement was not quantified
+      in the final presentation.
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Influence of Scaling:</strong>
+        Changes in system dimensions and mass significantly
+        influence the dynamic behavior of a mechanical system.
+      </li>
+
+      <li>
+        <strong>System Boundaries:</strong>
+        The selection of system boundaries influences the
+        assumptions, governing equations, and accuracy
+        of the resulting mathematical model.
+      </li>
+
+      <li>
+        <strong>Initial Equilibrium:</strong>
+        Establishing equilibrium before applying an external
+        load is critical when evaluating dynamic response.
+      </li>
+
+      <li>
+        <strong>Experimental Validation:</strong>
+        Computational simulations do not always accurately
+        reproduce physical behavior, emphasizing the
+        importance of experimental validation.
+      </li>
+
+    </ul>
+
+
+    <!-- FUTURE IMPROVEMENTS -->
+
+    <h4>Future Improvements</h4>
+
+    <p>
+      Following the completion of the prototype and computational
+      analysis, our team identified several opportunities
+      for future development:
+    </p>
+
+    <ul>
+
+      <li>
+        Model <strong>one-half of the vehicle</strong>
+        instead of one-quarter.
+      </li>
+
+      <li>
+        Investigate the use of a
+        <strong>larger or heavier wheel.</strong>
+      </li>
+
+      <li>
+        Optimize the <strong>spring stiffness</strong>
+        for the selected vehicle configuration.
+      </li>
+
+      <li>
+        Improve <strong>damping</strong> to reduce
+        unwanted vertical oscillations.
+      </li>
+
+      <li>
+        Incorporate a <strong>smooth, curved ramp</strong>
+        to excite the suspension instead of relying on
+        a momentary horizontal pushing force.
+      </li>
+
+    </ul>
+
+
+    <!-- CANVA PROJECT PRESENTATION -->
+
+    <h4>Final Project Presentation</h4>
+
+    <p>
+      The following presentation was developed collaboratively
+      by our team and documents the research question,
+      free-body diagrams, MATLAB simulation, experimental
+      testing, project findings, and proposed improvements.
+    </p>
+
+    <figure>
+
+      <video controls preload="metadata" playsinline
+             poster="Images/Spring Assisted Suspension/Presentation_Cover.jpg"
+             style="width:100%; max-width:800px;
+                    display:block; margin:1.5rem auto;
+                    border-radius:8px;">
+
+        <source
+          src="Videos/Spring Assisted Suspension/Parallel Spring Suspension Dynamics.mp4"
+          type="video/mp4">
+
+        Your browser does not support HTML5 video.
+
+      </video>
+
+      <figcaption>
+        <strong>Video 4: Parallel Spring Suspension Dynamics
+        — Final Project Presentation.</strong><br>
+
+        Final group presentation prepared by Jubei Matthiesen,
+        Lorena Ramirez, and Benjamin Lewis, documenting the
+        development, modeling, testing, and evaluation of
+        the spring-assisted suspension system.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- ========================================== -->
+    <!-- 6. SUPPORTING RESOURCES AND REFERENCES -->
+    <!-- ========================================== -->
+
+    <h3>Supporting Resources and References</h3>
+
+
+    <h4>MATLAB and MotionGenesis Source Files</h4>
+
+    <p>
+      The following files document the mathematical modeling,
+      system parameters, equations of motion, numerical
+      simulation, and animation developed throughout the project.
+    </p>
+
+    <ul>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/MATLAB_Source_Files.zip"
+           download>
+          Complete MATLAB and MotionGenesis Source Files (.zip)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/suspensionMain.m"
+           download>
+          MATLAB Main Program (.m)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/suspensionParams.m"
+           download>
+          System Parameters (.m)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/suspensionEOM.m"
+           download>
+          Equations of Motion (.m)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/animate_suspension.m"
+           download>
+          MATLAB Animation Script (.m)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/suspensionMG.txt"
+           target="_blank"
+           rel="noopener noreferrer">
+          MotionGenesis Model (.txt)
+        </a>
+      </li>
+
+    </ul>
+
+
+    <h4>Supplementary Numerical Analysis</h4>
+
+    <ul>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/Reconstructed_Model_Results.csv"
+           download>
+          Reconstructed Numerical Results (.csv)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Spring Assisted Suspension/reproduce_model.py"
+           download>
+          Numerical Reproduction Script (.py)
+        </a>
+      </li>
+
+    </ul>
+
+
+    <h4>Project Presentation</h4>
+
+    <p>
+
+      <a href="Videos/Spring Assisted Suspension/Parallel Spring Suspension Dynamics.mp4"
+         download>
+
+        Download Complete Project Presentation (.mp4)
+
+      </a>
+
+    </p>
+
   </div>
 </div>
+
+
+
+
+
+
+
+
 
 <!-- ========================================== -->
 <!-- 03: AUTOMATED BRAILLE PRINTER -->
 <!-- ========================================== -->
 <div class="detail-page" id="detail-braille-printer">
+
   <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
+    <button class="detail-back" onclick="closeDetail()">
+      ← Back to Portfolio
+    </button>
     <span class="detail-title-bar">Automated Braille Printer</span>
+
     <div class="detail-nav-arrows">
       <a class="detail-arrow-btn" onclick="openDetail('detail-active-suspension')">← Prev</a>
       <a class="detail-arrow-btn" onclick="openDetail('detail-elbow-arm')">Next →</a>
     </div>
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
       <span class="detail-badge">Mechatronics</span>
       <div class="detail-name">Automated Braille Printer</div>
       <div class="detail-meta">Mechatronics · Mar 2026 – May 2026</div>
+
       <div class="detail-chip-row">
-        <span class="detail-chip">Mechatronics</span><span class="detail-chip">Arduino</span><span class="detail-chip">Mechanical Design</span>
+        <span class="detail-chip">Embedded Systems</span>
+        <span class="detail-chip">Arduino</span>
+        <span class="detail-chip">SolidWorks</span>
+        <span class="detail-chip">Assistive Technology</span>
       </div>
     </div>
   </div>
+
+
   <div class="detail-body">
-    <h3>Project Overview</h3>
-    <p>Designed and built an automated Braille printer integrating precise stepper motor motion control, custom mechanical punching mechanisms, and embedded system programming.</p>
+
+    <!-- ====================================== -->
+    <!-- PROBLEM STATEMENT -->
+    <!-- ====================================== -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      Braille provides individuals who are blind or have
+      low vision with a tactile means of accessing written
+      information. The engineering challenge was to develop
+      an <strong>automated Braille printer</strong> capable
+      of translating text into raised dots on paper through
+      coordinated mechanical motion and electronically
+      controlled embossing.
+    </p>
+
+
+    <!-- ====================================== -->
+    <!-- PROJECT MOTIVATION -->
+    <!-- ====================================== -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      As part of our Mechatronics course, our team sought
+      to apply principles of <strong>mechanical design,
+      embedded systems, motor control, and sensor
+      integration</strong> to an assistive technology
+      application.
+    </p>
+
+    <p>
+      Our goal was to develop an electromechanical prototype
+      that connected digital text input with a physical
+      Braille output, demonstrating how engineering can
+      contribute to improved accessibility.
+    </p>
+
+
+    <!-- ====================================== -->
+    <!-- TARGET AUDIENCE -->
+    <!-- ====================================== -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      The intended application is accessible written
+      communication for <strong>individuals who are blind
+      or have low vision</strong>. The project also serves
+      as an educational demonstration for students and
+      engineers interested in assistive technology,
+      mechatronics, and automation.
+
+      The device is a laboratory prototype rather than a
+      validated commercial Braille embosser.
+    </p>
+
+
+    <!-- ====================================== -->
+    <!-- DESIGN, ANALYSIS, AND TESTING -->
+    <!-- ====================================== -->
+
+    <h3>Design, Analysis, and Testing</h3>
+
+    <br>
+    <h4>Mechanical Design and CAD</h4>
+
+    <p>
+      The printer incorporates a belt-driven carriage,
+      parallel guide rods, a paper-feed mechanism,
+      and a solenoid-actuated embossing head.
+
+      Two stepper motors control the <strong>X-axis
+      carriage movement and Y-axis paper movement</strong>,
+      positioning the embossing head relative to the paper.
+    </p>
+
+    <figure>
+      <img
+        src="Images/Braille Printer/base-stl.png"
+        alt="Isometric CAD rendering of the printer base"
+        style="width:100%; max-width:650px;
+               display:block; margin:1.5rem auto;
+               border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 1: Braille Printer Base CAD Model.</strong><br>
+        Isometric rendering of the supplied STL geometry
+        showing the enclosure, mounting features, and
+        openings for component integration.
+      </figcaption>
+    </figure>
+
+
+    <!-- ELECTRONIC COMPONENTS -->
+
+    <br>
+    <h4>Electronic Components and System Architecture</h4>
+
+    <p>
+      An <strong>Arduino Mega 2560</strong> coordinates
+      the stepper motors, solenoid, sensors, and user
+      interface. The principal hardware documented
+      in the project includes:
+    </p>
+
+    <ul>
+      <li>
+        <strong>NEMA 17 Stepper Motors:</strong>
+        X-axis carriage movement and Y-axis paper feed.
+      </li>
+
+      <li>
+        <strong>GT2 Belts, Pulleys, and Guide Rods:</strong>
+        Mechanical motion transmission and guidance.
+      </li>
+
+      <li>
+        <strong>Solenoid:</strong>
+        Actuation of the Braille embossing mechanism.
+      </li>
+
+      <li>
+        <strong>MOSFET and Flyback Diode:</strong>
+        Solenoid switching and inductive-load protection.
+      </li>
+
+      <li>
+        <strong>IR Reflective and Break-Beam Sensors:</strong>
+        Paper detection and referencing.
+      </li>
+
+      <li>
+        <strong>Hall Effect Sensor:</strong>
+        Y-axis homing reference in the integrated firmware.
+      </li>
+
+      <li>
+        <strong>OLED Display, LEDs, and Push Buttons:</strong>
+        System status feedback and operator controls.
+      </li>
+    </ul>
+
+
+    <!-- ELECTRICAL SCHEMATICS -->
+
+    <br>
+    <h4>Electrical Schematics</h4>
+
+    <p>
+      The electrical schematics were developed in EasyEDA
+      and document the connections between the
+      microcontroller, sensors, motor drivers, solenoid,
+      and user-interface components.
+    </p>
+
+    <figure>
+      <a href="Documents/Braille Printer/sensors-and-display.pdf"
+         target="_blank" rel="noopener noreferrer">
+
+        <img
+          src="Images/Braille Printer/sensors-and-display.png"
+          alt="Hall effect sensor, IR sensors, and OLED schematic"
+          style="width:100%; max-width:860px;
+                 display:block; margin:1.5rem auto;
+                 border-radius:8px;
+                 border:1px solid #C8BBC0;">
+      </a>
+
+      <figcaption>
+        <strong>Figure 2: Sensor and OLED Display Schematic.</strong><br>
+        Electrical connections between the Arduino Mega,
+        optical sensors, Hall effect sensor, and OLED
+        display module.
+      </figcaption>
+
+    </figure>
+
+
+    <figure>
+      <a href="Documents/Braille Printer/motors-solenoid-and-controls.pdf"
+         target="_blank" rel="noopener noreferrer">
+
+        <img
+          src="Images/Braille Printer/motors-solenoid-and-controls.png"
+          alt="Stepper motor, solenoid, MOSFET, LED and button schematic"
+          style="width:100%; max-width:860px;
+                 display:block; margin:1.5rem auto;
+                 border-radius:8px;
+                 border:1px solid #C8BBC0;">
+      </a>
+
+      <figcaption>
+        <strong>Figure 3: Actuation and Control System Schematic.</strong><br>
+        Electrical design of the X- and Y-axis stepper
+        motors, solenoid switching circuitry,
+        indicator LEDs, and push-button controls.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- ARDUINO PROGRAMMING -->
+
+    <br>
+    <h4>Arduino Programming and Braille Encoding</h4>
+
+    <p>
+      The firmware represents alphabetic characters as
+      <strong>six-bit binary patterns</strong>, corresponding
+      to the six possible dot positions in a Braille cell.
+      Text received through serial communication is
+      translated into these patterns, and the program
+      coordinates motor movement and solenoid activation
+      to emboss the selected dots.
+    </p>
+
+    <p>
+      The archived integrated firmware defines a
+      <strong>9-row by 12-column grid with a designed
+      capacity of 108 Braille cells</strong>.
+    </p>
+
+    <ul>
+      <li><strong>Nominal Braille Dot Spacing:</strong> 2.5 mm</li>
+      <li><strong>Horizontal Cell Spacing:</strong> 6 mm</li>
+      <li><strong>Vertical Cell Spacing:</strong> 10 mm</li>
+      <li><strong>Designed Capacity:</strong> 108 Braille cells</li>
+    </ul>
+
+    <p>
+      These are programmed design values rather than
+      experimentally verified dimensions.
+      The most comprehensive archived firmware also
+      incorporates sensor-based homing, operating states,
+      OLED feedback, LED indicators, and start, pause,
+      and stop controls.
+    </p>
+
+    <br>
+    <h4>Character Translation Code</h4>
+
+    <pre style="background:#272127; color:#FFFFFF;
+                padding:1rem; border-radius:8px;
+                overflow-x:auto; margin:1.5rem 0;
+                font-size:0.85rem; line-height:1.6;"><code>unsigned char translateChar(char c) {
+  if (c &gt;= 'a' &amp;&amp; c &lt;= 'z') return brailleAlpha[c - 'a'];
+  if (c &gt;= 'A' &amp;&amp; c &lt;= 'Z') return brailleAlpha[c - 'A'];
+  return 0x00;
+}</code></pre>
+
+    <p>
+      This code excerpt illustrates the conversion of
+      alphabetic characters into corresponding Braille
+      dot patterns. Full Braille transcription, including
+      capitalization and punctuation, was not established
+      by the archived code.
+    </p>
+
+
+    <!-- TESTING -->
+
+    <br>
+    <h4>System Integration and Testing</h4>
+
+    <p>
+      Individual component programs were developed for
+      motor movement, solenoid actuation, sensor readings,
+      display feedback, and operator controls.
+
+      These components were subsequently integrated into
+      the assembled prototype for laboratory testing.
+    </p>
+
+    <p>
+      The principal considerations during integration
+      included aligning the embossing head, feeding the
+      paper, homing the axes, and coordinating motor
+      movement with solenoid activation.
+
+      The demonstration documents prototype operation,
+      although dot-placement accuracy and tactile
+      readability were not quantified in the available
+      project materials.
+    </p>
+
+
+    <!-- ====================================== -->
+    <!-- FINAL DESIGN -->
+    <!-- ====================================== -->
+
+    <h3>Final Design</h3>
+
+    <p>
+      The completed laboratory prototype consists of a
+      mechanical frame, belt-driven embossing carriage,
+      paper-feed mechanism, and front-facing operator
+      interface.
+
+      The photographs below show the integration of the
+      mechanical and electronic systems into the physical
+      printer.
+    </p>
+
+    <h4>Project Photographs</h4>
+
+    <div class="brain-photo-grid">
+
+      <figure>
+        <img
+          src="Images/Braille Printer/prototype-front.jpg"
+          alt="Front view of the completed Braille printer"
+          style="width:100%; max-width:650px;
+                 aspect-ratio:4/3; object-fit:contain;
+                 display:block; margin:1.5rem auto;
+                 border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 4: Front View of the Braille Printer.</strong><br>
+          Completed laboratory prototype showing the OLED
+          display, push buttons, linear guide rods,
+          and embossing carriage.
+        </figcaption>
+      </figure>
+
+
+      <figure>
+        <img
+          src="Images/Braille Printer/prototype-isometric.jpg"
+          alt="Three-quarter view of the completed Braille printer"
+          style="width:100%; max-width:650px;
+                 aspect-ratio:4/3; object-fit:contain;
+                 display:block; margin:1.5rem auto;
+                 border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 5: Final Mechanical Assembly.</strong><br>
+          Three-quarter view showing the belt-driven
+          carriage, paper-feed rollers, structural
+          supports, and parallel guide rods.
+        </figcaption>
+      </figure>
+
+    </div>
+
+
+    <!-- PROTOTYPE DEMONSTRATION -->
+
+    <h4>Prototype Demonstration</h4>
+
+    <figure class="project-video">
+
+      <video controls preload="metadata"
+             playsinline
+             poster="Images/Braille Printer/demo-poster.jpg"
+             style="width:100%; max-width:550px;
+                    display:block; margin:1.5rem auto;
+                    border-radius:8px;">
+
+        <source
+          src="Images/Braille Printer/prototype-demo.mp4"
+          type="video/mp4">
+
+        Your browser does not support HTML5 video.
+
+      </video>
+
+      <figcaption>
+        <strong>Video 1: Automated Braille Printer Demonstration.</strong><br>
+        Laboratory demonstration of the assembled prototype
+        showing carriage motion and the integrated
+        operator interface.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- ====================================== -->
+    <!-- SUPPORTING RESOURCES AND REFERENCES -->
+    <!-- ====================================== -->
+
+    <h3>Supporting Resources and References</h3>
+
+    <br>
+    <h4>Arduino Source Code</h4>
+
+    <p>
+      The following files document the development of
+      the integrated Braille printer firmware. Version 2.4
+      contains the most comprehensive functionality in
+      the archive; the exact version used during the
+      final demonstration has not been confirmed.
+    </p>
+
+    <ul>
+      <li>
+        <a href="Documents/Braille Printer/finalY.ino" download>
+          Download Integrated Firmware v2.4
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Braille Printer/finalx.ino" download>
+          Download Earlier Firmware v1.5
+        </a>
+      </li>
+    </ul>
+
+
+    <br>
+    <h4>Electrical Schematics</h4>
+
+    <ul>
+      <li>
+        <a href="Documents/Braille Printer/sensors-and-display.pdf"
+           target="_blank" rel="noopener noreferrer">
+          Sensor and OLED Display Schematic (PDF)
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Braille Printer/motors-solenoid-and-controls.pdf"
+           target="_blank" rel="noopener noreferrer">
+          Motor, Solenoid, and Controls Schematic (PDF)
+        </a>
+      </li>
+    </ul>
+
+
+    <br>
+    <h4>CAD and Hardware Documentation</h4>
+
+    <p>
+      The CAD rendering was generated from the supplied
+      printer base STL.
+
+      The project archive also contains third-party
+      GrabCAD model files; the original creator and
+      model license remain to be verified.
+
+      The hardware summary is based on the supplied
+      project documentation.
+    </p>
+
   </div>
 </div>
+
+
+
+
+
+
+
 
 <!-- ========================================== -->
 <!-- 04: ELBOW ACTUATED ARM - GRIP -->
 <!-- ========================================== -->
+
 <div class="detail-page" id="detail-elbow-arm">
+
   <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
-    <span class="detail-title-bar">Elbow Actuated Arm — GRiP</span>
+    <button class="detail-back" onclick="closeDetail()">
+      ← Back to Portfolio
+    </button>
+
+    <span class="detail-title-bar">
+      Elbow Actuated Arm — GRiP
+    </span>
+
     <div class="detail-nav-arrows">
-      <a class="detail-arrow-btn" onclick="openDetail('detail-braille-printer')">← Prev</a>
-      <a class="detail-arrow-btn" onclick="openDetail('detail-alignr')">Next →</a>
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-braille-printer')">
+        ← Prev
+      </a>
+
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-alignr')">
+        Next →
+      </a>
     </div>
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
+
       <span class="detail-badge">Assistive Tech</span>
-      <div class="detail-name">Elbow Actuated Arm — GRiP</div>
-      <div class="detail-meta">GRiP · Feb 2026 – May 2026</div>
-      <div class="detail-chip-row">
-        <span class="detail-chip">SolidWorks</span><span class="detail-chip">3D Printing</span><span class="detail-chip">Assistive Tech</span>
+
+      <div class="detail-name">
+        Elbow Actuated Arm — GRiP
       </div>
+
+      <div class="detail-meta">
+        GRiP · Feb 2026 – May 2026
+      </div>
+
+      <div class="detail-chip-row">
+        <span class="detail-chip">SolidWorks</span>
+        <span class="detail-chip">3D Printing</span>
+        <span class="detail-chip">Assistive Technology</span>
+        <span class="detail-chip">Mechanical Design</span>
+        <span class="detail-chip">Prototyping</span>
+      </div>
+
     </div>
   </div>
+
   <div class="detail-body">
-    <h3>Project Overview</h3>
-    <p>Designed and built an elbow-actuated mechanical arm device to assist users with upper-limb mobility and task execution.</p>
+
+
+    <!-- ========================================== -->
+    <!-- 1. PROBLEM STATEMENT -->
+    <!-- ========================================== -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      Through Generational Relief in Prosthetics (GRiP),
+      our team developed a customized elbow-actuated
+      prosthetic arm for a young girl with
+      <strong>Type II radial aplasia.</strong>
+      The recipient experienced limitations in finger
+      flexion and grasping while retaining the ability
+      to actuate her elbow.
+    </p>
+
+    <p>
+      Our engineering objective was to develop a
+      <strong>body-powered mechanical prosthetic arm</strong>
+      capable of translating elbow motion into finger
+      articulation, allowing the recipient to grasp
+      objects and assisting her with everyday activities.
+    </p>
+
+    <p>
+      The device needed to accommodate her individual
+      anatomy while prioritizing comfort, functionality,
+      adjustability, durability, and ease of use.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 2. PROJECT MOTIVATION -->
+    <!-- ========================================== -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      This project was motivated by our desire to apply
+      mechanical engineering principles to assistive
+      technology and positively impact the life of an
+      individual with an upper-limb difference.
+    </p>
+
+    <p>
+      Through the integration of
+      <strong>computer-aided design, additive manufacturing,
+      mechanical mechanisms, and user-centered design,</strong>
+      our team sought to develop a customized solution
+      that addressed the specific needs of the recipient.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 3. TARGET AUDIENCE -->
+    <!-- ========================================== -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      The primary intended user was a young girl with
+      Type II radial aplasia who experienced difficulty
+      independently grasping objects.
+    </p>
+
+    <p>
+      The project also demonstrates an engineering approach
+      relevant to individuals interested in
+      <strong>prosthetics, biomedical engineering,
+      rehabilitation engineering, and assistive technology
+      development.</strong>
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- 4. DESIGN, ANALYSIS, AND TESTING -->
+    <!-- ========================================== -->
+
+    <h3>Design, Analysis, and Testing</h3>
+
+
+    <!-- USER MEASUREMENTS -->
+
+    <h4>User Needs and Anthropometric Measurements</h4>
+
+    <p>
+      Prior to developing the prosthetic arm, our team
+      collected anthropometric measurements to ensure
+      that the device could be appropriately customized
+      to the recipient's anatomy.
+    </p>
+
+    <p>
+      The measurements informed the geometry, dimensions,
+      and positioning of the forearm support, upper-arm
+      cuff, prosthetic hand, and mechanical joints.
+    </p>
+
+    <ul>
+      <li>Elbow-to-wrist length</li>
+      <li>Wrist-to-fingertip length</li>
+      <li>Wrist circumference</li>
+      <li>Forearm circumference</li>
+      <li>Upper-arm circumference</li>
+    </ul>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Forearm_Measurement.webp"
+          alt="Forearm length measurement"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 1: Forearm Length Measurement.</strong><br>
+          Elbow-to-wrist measurement used to inform
+          the length of the customized forearm support.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Hand_Length_Measurement.webp"
+          alt="Wrist-to-fingertip measurement"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 2: Hand Length Measurement.</strong><br>
+          Wrist-to-fingertip measurement used to determine
+          appropriate prosthetic hand dimensions.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Wrist_Circumference_Measurement.webp"
+          alt="Wrist circumference measurement"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 3: Wrist Circumference Measurement.</strong><br>
+          Circumferential measurement used to inform the
+          geometry and fit of the wearable components.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- MECHANICAL DESIGN -->
+
+    <h4>Mechanical Design and Actuation Principle</h4>
+
+    <p>
+      The prosthetic arm was developed by adapting the
+      <strong>UnLimbited Arm</strong> reference design
+      to accommodate the recipient's specific anatomy
+      and functional needs.
+    </p>
+
+    <p>
+      The body-powered mechanism utilizes elbow movement
+      to generate tension in tendon lines routed through
+      the articulated fingers. This tension allows the
+      fingers to flex and form a grasp. Elastic return
+      elements assist with reopening the fingers when
+      the tension is released.
+    </p>
+
+    <p>
+      The principal mechanical components include:
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Upper-arm cuff:</strong>
+        Provides an attachment point above the elbow.
+      </li>
+
+      <li>
+        <strong>Forearm support:</strong>
+        Accommodates the recipient's forearm and connects
+        the elbow mechanism to the prosthetic hand.
+      </li>
+
+      <li>
+        <strong>Articulated hand:</strong>
+        Incorporates mechanically connected finger
+        segments and rotational joints.
+      </li>
+
+      <li>
+        <strong>Tendon lines:</strong>
+        Transfer tension generated by elbow movement
+        to the articulated fingers.
+      </li>
+
+      <li>
+        <strong>Elastic return elements:</strong>
+        Assist with returning the fingers to their
+        open position.
+      </li>
+
+      <li>
+        <strong>Padding and adjustable straps:</strong>
+        Provide cushioning, retention, and adjustability.
+      </li>
+
+    </ul>
+
+    <figure>
+
+      <img
+        src="Images/Elbow Actuated Arm/Initial_Prototype.webp"
+        alt="Initial elbow-actuated prosthetic arm prototype"
+        loading="lazy"
+        style="width:100%; max-width:420px;
+               height:auto; display:block;
+               margin:1.5rem auto;
+               border-radius:8px; border:none;">
+
+      <figcaption>
+        <strong>Figure 4: Initial Prototype Assembly.</strong><br>
+        Early prototype incorporating the forearm support,
+        upper-arm cuff, articulated hand, and mechanical
+        attachment points.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- CAD DEVELOPMENT -->
+
+    <h4>CAD Development and Design Iteration</h4>
+
+    <p>
+      Our team utilized <strong>SolidWorks</strong> to
+      develop and evaluate successive design iterations
+      of the prosthetic arm.
+    </p>
+
+    <p>
+      The customized forearm support and upper-arm cuff
+      underwent geometric revisions to accommodate the
+      recipient's anatomy, improve component integration,
+      and provide appropriate locations for mechanical
+      joints and securing straps.
+    </p>
+
+    <p>
+      The following CAD visualizations were generated
+      directly from the archived STL files. The cuff
+      and forearm support are shown in their print-ready
+      configurations.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <a href="Images/Elbow Actuated Arm/CAD_Mk2_Forearm.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Elbow Actuated Arm/CAD_Mk2_Forearm.png"
+            alt="Mk2 wide forearm support CAD model"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain;
+                   border-radius:8px; border:none;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 5: Mk2 Wide Forearm Support.</strong><br>
+          Revised forearm geometry incorporating strap
+          slots, mounting features, and mechanical
+          attachment points.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/Elbow Actuated Arm/CAD_Wide_Cuff.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Elbow Actuated Arm/CAD_Wide_Cuff.png"
+            alt="Wide upper-arm cuff CAD model"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain;
+                   border-radius:8px; border:none;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 6: Wide Upper-Arm Cuff.</strong><br>
+          Revised cuff geometry incorporating the
+          attachment and pivot features required for
+          the elbow-actuated mechanism.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/Elbow Actuated Arm/CAD_Palm.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Elbow Actuated Arm/CAD_Palm.png"
+            alt="Prosthetic palm CAD model"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain;
+                   border-radius:8px; border:none;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 7: Prosthetic Palm CAD Model.</strong><br>
+          UnLimbited Arm palm component incorporating
+          attachment features for the articulated
+          fingers and forearm support.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/Elbow Actuated Arm/CAD_Fingers_Pins.png"
+           target="_blank" rel="noopener noreferrer">
+
+          <img
+            src="Images/Elbow Actuated Arm/CAD_Fingers_Pins.png"
+            alt="Finger segments and mechanical pins"
+            loading="lazy"
+            style="width:100%; aspect-ratio:4/3;
+                   object-fit:contain;
+                   border-radius:8px; border:none;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 8: Finger Segments and Pins.</strong><br>
+          Individual finger segments, phalanges, and
+          mechanical pins used to construct the
+          articulated prosthetic hand.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <p style="font-size:0.9rem;">
+      Select any CAD visualization to view it at a larger size.
+    </p>
+
+
+    <!-- MATERIALS AND HARDWARE -->
+
+    <h4>Materials and Hardware</h4>
+
+    <p>
+      The development of the prosthetic arm required
+      a combination of 3D-printed polymer components,
+      mechanical fasteners, tendon lines, elastic bands,
+      cushioning materials, and adjustable straps.
+    </p>
+
+    <p>
+      The following table summarizes the available
+      components and sizes provided in the prosthetic
+      hardware kit. Not every available size or quantity
+      was necessarily used in the final assembly.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    text-align:left;">
+
+        <thead>
+
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:10px;">Component</th>
+            <th style="padding:10px;">Specifications</th>
+            <th style="padding:10px;">Purpose</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Tensioner Screws</td>
+            <td style="padding:10px;">
+              #4 × 3/4", #6 × 1", #8 × 1 1/4";
+              4 of each size
+            </td>
+            <td style="padding:10px;">
+              Secure and adjust tendon tension
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Palm Screws</td>
+            <td style="padding:10px;">
+              #4 × 3/8", #6 × 1/2", #8 × 5/8";
+              15 of each size
+            </td>
+            <td style="padding:10px;">
+              Mechanical fastening
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Tendon Lines</td>
+            <td style="padding:10px;">
+              16 ft of 80 lb-rated braided fishing line;
+              10 ft each of 1 mm and 2 mm flexible cord
+            </td>
+            <td style="padding:10px;">
+              Transfer tension to the articulated fingers
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Elastic Bands</td>
+            <td style="padding:10px;">
+              Extra-heavy non-latex dental bands;
+              1/4" and 5/16"
+            </td>
+            <td style="padding:10px;">
+              Assist finger return
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Firm Foam Padding</td>
+            <td style="padding:10px;">
+              12" × 6"; 1/8" thickness
+            </td>
+            <td style="padding:10px;">
+              Cushion user-contact surfaces
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Gel Fingertip Grips</td>
+            <td style="padding:10px;">
+              Size 3; quantity of 10
+            </td>
+            <td style="padding:10px;">
+              Improve contact with grasped objects
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Velcro Straps</td>
+            <td style="padding:10px;">
+              12" × 1" with buckles;
+              additional straps considered
+            </td>
+            <td style="padding:10px;">
+              Secure the wearable components
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+
+    <!-- ADDITIONAL MATERIALS -->
+
+    <h4>Additional Material and Hardware Selection</h4>
+
+    <p>
+      Additional materials were researched to improve
+      the comfort, mechanical integrity, and functionality
+      of the prosthetic arm. These components represent
+      material and hardware alternatives considered
+      during the design process.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    text-align:left;">
+
+        <thead>
+
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:10px;">Application</th>
+            <th style="padding:10px;">Materials Considered</th>
+            <th style="padding:10px;">Design Consideration</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Internal Lining</td>
+            <td style="padding:10px;">
+              Polyurethane rubber or EVA foam sheets;
+              1/8" thickness
+            </td>
+            <td style="padding:10px;">
+              Cushioning, comfort, and fit
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Pivot Joints</td>
+            <td style="padding:10px;">
+              Stainless-steel precision shoulder screws;
+              candidate shoulder diameters of 7/32"
+              and 3/16"
+            </td>
+            <td style="padding:10px;">
+              Joint integrity and smooth rotation
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Retaining Hardware</td>
+            <td style="padding:10px;">
+              Thin-profile nylon-insert locknuts;
+              candidate 8-32 thread
+            </td>
+            <td style="padding:10px;">
+              Secure mechanical connections and
+              minimize hardware protrusion
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Tendon Material</td>
+            <td style="padding:10px;">
+              Braided ultra-high molecular weight
+              polyethylene (UHMWPE) or braided fishing line
+            </td>
+            <td style="padding:10px;">
+              Tensile strength, flexibility, and
+              reliable tension transfer
+            </td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Fingertip Grips</td>
+            <td style="padding:10px;">
+              Silicone rubber, polyurethane rubber,
+              rubber coatings, or fingertip grips
+            </td>
+            <td style="padding:10px;">
+              Contact friction and grasp stability
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      These materials were evaluated as potential design
+      options and do not represent a confirmed list of
+      every material used in the final device.
+    </p>
+
+
+    <!-- ADDITIVE MANUFACTURING -->
+
+    <h4>Additive Manufacturing</h4>
+
+    <p>
+      The customized prosthetic components were manufactured
+      using <strong>polylactic acid (PLA)</strong> through
+      fused filament fabrication (FFF).
+    </p>
+
+    <p>
+      The CAD files were prepared for manufacturing using
+      PrusaSlicer. Printing parameters were selected to
+      balance manufacturing time, material usage, geometric
+      accuracy, and component integrity.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    text-align:left;">
+
+        <thead>
+
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:10px;">Printing Parameter</th>
+            <th style="padding:10px;">Setting</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Material</td>
+            <td style="padding:10px;">PLA</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">3D Printer</td>
+            <td style="padding:10px;">Prusa CORE One</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Nozzle Diameter</td>
+            <td style="padding:10px;">0.4 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Layer Height</td>
+            <td style="padding:10px;">0.20 mm</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Perimeters</td>
+            <td style="padding:10px;">3</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Top Solid Layers</td>
+            <td style="padding:10px;">3</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Infill Density</td>
+            <td style="padding:10px;">35%</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Infill Pattern</td>
+            <td style="padding:10px;">Honeycomb</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Support Material</td>
+            <td style="padding:10px;">
+              Automatic snug supports, with tendon
+              passages kept clear
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+
+    <!-- MANUFACTURING TIME -->
+
+    <h4>Estimated Manufacturing Time</h4>
+
+    <p>
+      The following estimated printing times were obtained
+      from the archived Prusa print-job filenames.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    text-align:left;">
+
+        <thead>
+
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:10px;">Component</th>
+            <th style="padding:10px;">Estimated Print Time</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Mk2 Wide Forearm</td>
+            <td style="padding:10px;">2 hr 47 min</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Wide Upper-Arm Cuff</td>
+            <td style="padding:10px;">1 hr 36 min</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Fingers and Pins</td>
+            <td style="padding:10px;">2 hr</td>
+          </tr>
+
+          <tr style="border-bottom:1px solid #C8BBC0;">
+            <td style="padding:10px;">Prosthetic Palm</td>
+            <td style="padding:10px;">2 hr 39 min</td>
+          </tr>
+
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <td style="padding:10px;">
+              <strong>Total Estimated Printing Time</strong>
+            </td>
+
+            <td style="padding:10px;">
+              <strong>9 hr 2 min</strong>
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+
+    <!-- PROTOTYPE DEVELOPMENT -->
+
+    <h4>Prototype Assembly and Design Iteration</h4>
+
+    <p>
+      Following additive manufacturing, our team assembled
+      the prosthetic components using mechanical fasteners,
+      integrated the articulated finger joints, routed
+      the tendon lines, and incorporated cushioning and
+      adjustable straps.
+    </p>
+
+    <p>
+      An earlier prosthetic device had experienced a pin
+      failure, which emphasized the importance of joint
+      integrity, reliable mechanical connections, and
+      design iteration throughout the development process.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Cuff_Iterations.webp"
+          alt="Successive upper-arm cuff prototypes"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 9: Upper-Arm Cuff Design Iterations.</strong><br>
+          Comparison of two 3D-printed cuff designs
+          demonstrating modifications to the geometry
+          and mechanical connection features.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Assembly_Work.webp"
+          alt="Collaborative mechanical assembly"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 10: Collaborative Mechanical Assembly.</strong><br>
+          GRiP Advisor Dr. Stephen Arce and my fellow team members integrating and adjusting the
+          manufactured components using mechanical fasteners and workshop tools.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Tendon_Routing.webp"
+          alt="Tendon routing through the prosthetic fingers"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 11: Tendon-Driven Hand Assembly.</strong><br>
+          Integration of tendon lines into the articulated
+          fingers and thumb to facilitate mechanical
+          grasping motion.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <img
+          src="Images/Elbow Actuated Arm/Padded_Components.webp"
+          alt="Forearm support with internal padding and prosthetic hand"
+          loading="lazy"
+          style="width:100%; height:320px;
+                 object-fit:contain; display:block;
+                 border-radius:8px; border:none;">
+
+        <figcaption>
+          <strong>Figure 12: Prosthetic Components and Internal Padding.</strong><br>
+          Revised forearm support, upper-arm cuff,
+          cushioning material, and articulated hand
+          prior to final device integration.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- FUNCTIONAL TESTING -->
+
+    <h4>Functional Testing</h4>
+
+    <p>
+      Functional bench testing was conducted to evaluate
+      the mechanical articulation of the 3D-printed hand
+      prior to completing the prosthetic arm assembly.
+    </p>
+
+    <p>
+      Tendon tension was manually applied and released
+      to observe finger flexion, extension, and the
+      mechanical response of the articulated hand.
+    </p>
+
+    <figure>
+
+      <video controls preload="metadata" playsinline
+             style="width:100%; max-width:330px;
+                    display:block; margin:1.5rem auto;
+                    border-radius:8px;">
+
+        <source
+          src="Videos/Elbow Actuated Arm/Hand_Actuation_Test.mp4"
+          type="video/mp4">
+
+        Your browser does not support HTML5 video.
+
+      </video>
+
+      <figcaption>
+        <strong>Video 1: Tendon-Driven Hand Actuation Test.</strong><br>
+        Functional demonstration of the articulated fingers
+        opening and closing as mechanical tension is applied
+        and released through the tendon lines.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- ========================================== -->
+    <!-- 5. FINAL DESIGN -->
+    <!-- ========================================== -->
+
+    <h3>Final Design</h3>
+
+<p>
+  The completed elbow-actuated prosthetic arm incorporated
+  a customized forearm support, upper-arm cuff, articulated
+  mechanical hand, tendon-driven actuation mechanism,
+  cushioning, and adjustable securing straps.
+</p>
+
+<p>
+  The final design utilized the recipient's available
+  elbow motion to generate tension in the tendon lines,
+  facilitating finger articulation and assisting with
+  grasping everyday objects.
+</p>
+
+<p>
+  Our team delivered the completed prosthetic arm at
+  <strong>Hand Camp</strong>, an annual GRiP event where
+  engineering teams have the opportunity to meet their
+  recipients, spend time with them and their families,
+  and personally deliver their customized prosthetic
+  devices.
+</p>
+
+<p>
+  Seeing the recipient operate the device firsthand
+  was a rewarding experience that demonstrated the
+  real-world impact of our engineering efforts and
+  reinforced the importance of user-centered design.
+</p>
+
+<figure>
+
+  <img
+    src="Images/Elbow Actuated Arm/Final_Device_Demonstration.png"
+    alt="Recipient demonstrating her elbow-actuated prosthetic arm at Hand Camp"
+    loading="lazy"
+    style="width:100%; max-width:440px;
+           height:auto; display:block;
+           margin:1.5rem auto;
+           border-radius:8px; border:none;">
+
+  <figcaption>
+    <strong>Figure 13: Prosthetic Arm Demonstration at Hand Camp.</strong><br>
+    Following the delivery of her customized prosthetic
+    arm, the recipient demonstrated its functionality
+    by bending her elbow to generate tension in the
+    tendon lines, causing the articulated fingers to
+    close around and securely grasp a cup.
+    The photograph has been edited to protect individual privacy.
+  </figcaption>
+
+</figure>
+
+    <!-- FINAL RESULTS -->
+
+    <br><h4>Final Results and Project Takeaways</h4>
+
+    <p>
+      The final demonstration documented the recipient
+      utilizing the completed prosthetic arm to grasp
+      an object, illustrating the practical application
+      of the mechanical actuation mechanism.
+    </p>
+
+    <p>
+      Through this project, our team gained experience
+      in several engineering disciplines:
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>User-Centered Design:</strong>
+        Translating individualized user needs and
+        anthropometric measurements into engineering
+        design requirements.
+      </li>
+
+      <li>
+        <strong>Computer-Aided Design:</strong>
+        Developing customized prosthetic components
+        and evaluating successive design iterations.
+      </li>
+
+      <li>
+        <strong>Additive Manufacturing:</strong>
+        Preparing and manufacturing functional
+        polymer-based components using 3D printing.
+      </li>
+
+      <li>
+        <strong>Mechanical Integration:</strong>
+        Combining articulated joints, tendon lines,
+        elastic elements, fasteners, and structural
+        components into a functional mechanism.
+      </li>
+
+      <li>
+        <strong>Functional Testing:</strong>
+        Evaluating mechanical articulation and
+        observing the functionality of the assembled device.
+      </li>
+
+    </ul>
+
+    <p>
+      The photographs and test footage demonstrate
+      qualitative functional performance. Quantitative
+      grip-force, long-term durability, and clinical
+      performance measurements were not documented
+      during this project.
+    </p>
+
+
+    <!-- FUTURE IMPROVEMENTS -->
+
+    <h4>Future Improvements</h4>
+
+    <ul>
+
+      <li>
+        Conduct repeated actuation testing to evaluate
+        the durability of the finger joints and pins.
+      </li>
+
+      <li>
+        Refine tendon routing and tensioning to improve
+        finger articulation.
+      </li>
+
+      <li>
+        Evaluate alternative materials for improved
+        cushioning and fingertip grip.
+      </li>
+
+      <li>
+        Refine strap positioning and wearable geometry
+        through appropriate recipient feedback.
+      </li>
+
+      <li>
+        Reevaluate component dimensions as the
+        recipient grows and her needs change.
+      </li>
+
+    </ul>
+
+    <!-- TEAM ACKNOWLEDGMENTS -->
+
+    <h4>Team Acknowledgments</h4>
+
+<p>
+  A special thank you to my teammates,
+  <strong>Danielle Oz, Miguel Pichardo, Stephen Uricchio,
+  and Maria Villalba</strong>, for their dedication,
+  creativity, and collaboration throughout this project.
+  It was incredibly rewarding to work alongside them
+  and see our collective engineering efforts make a
+  meaningful impact on someone's life.
+</p>
+
+
+    <!-- ========================================== -->
+    <!-- 6. SUPPORTING RESOURCES AND REFERENCES -->
+    <!-- ========================================== -->
+
+    <h3>Supporting Resources and References</h3>
+
+
+    <h4>Manufacturing Documentation</h4>
+
+    <p>
+      The following resources document the materials,
+      manufacturing parameters, and fabrication
+      considerations associated with the project.
+    </p>
+
+    <ul>
+
+      <li>
+        <a href="Documents/Elbow Actuated Arm/Prusa_Print_Settings.txt"
+           target="_blank" rel="noopener noreferrer">
+
+          PrusaSlicer Printing Parameters (.txt)
+
+        </a>
+      </li>
+
+      <li>
+        <a href="Documents/Elbow Actuated Arm/Materials_and_Fabrication_Notes.txt"
+           download>
+
+          Materials and Fabrication Summary (.txt)
+
+        </a>
+      </li>
+
+    </ul>
+
+
+    <h4>Original Prosthetic Design References</h4>
+
+    <p>
+      The prosthetic arm was developed by adapting the
+      UnLimbited Arm reference design to accommodate
+      the recipient's individualized anatomy and
+      functional needs.
+    </p>
+
+    <ul>
+
+      <li>
+        <a href="https://www.teamunlimbited.org/arms"
+           target="_blank" rel="noopener noreferrer">
+
+          Team UnLimbited — Prosthetic Arm Design
+
+        </a>
+      </li>
+
+      <li>
+        <a href="https://hub.e-nable.org/s/e-nable-devices/wiki/35/unlimbited-arm-v21"
+           target="_blank" rel="noopener noreferrer">
+
+          e-NABLE — UnLimbited Arm Design Reference
+
+        </a>
+      </li>
+
+    </ul>
+
   </div>
 </div>
 
-<!-- ========================================== -->
-<!-- 05: ALIGNR — AI INTERNSHIP MATCHING PLATFORM -->
-<!-- ========================================== -->
-<div class="detail-page" id="detail-alignr">
-  <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
-    <span class="detail-title-bar">Alignr — AWS Design Sprint</span>
-    <div class="detail-nav-arrows">
-      <a class="detail-arrow-btn" onclick="openDetail('detail-elbow-arm')">← Prev</a>
-      <a class="detail-arrow-btn" onclick="openDetail('detail-stirling')">Next →</a>
-    </div>
-  </div>
-  <div class="detail-hero">
-    <div class="detail-inner">
-      <span class="detail-badge">Product Design</span>
-      <div class="detail-name">Alignr — AI Internship Matching Platform</div>
-      <div class="detail-meta">Innovation Hub × AWS 24-Hour Design Sprint · February 2026</div>
-    </div>
-  </div>
-  <div class="detail-body">
-    <h3>Project Details</h3>
-    <p>Created an AI-powered platform generating tailored resumes and alignment scoring during a 24-hour sprint using AWS Working Backwards methodology.</p>
-  </div>
-</div>
+
+
+
 
 <!-- ========================================== -->
 <!-- 06: STIRLING ENGINE -->
 <!-- ========================================== -->
+
 <div class="detail-page" id="detail-stirling">
+
   <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
+    <button class="detail-back" onclick="closeDetail()">
+      ← Back to Portfolio
+    </button>
+
     <span class="detail-title-bar">Stirling Engine</span>
+
     <div class="detail-nav-arrows">
-      <a class="detail-arrow-btn" onclick="openDetail('detail-alignr')">← Prev</a>
-      <a class="detail-arrow-btn" onclick="openDetail('detail-wheelchair')">Next →</a>
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-alignr')">← Prev</a>
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-wheelchair')">Next →</a>
     </div>
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
-      <span class="detail-badge">⭐ Lead Project</span>
-      <div class="detail-name">Stirling Engine — Analysis, CAD & Fabrication</div>
-      <div class="detail-meta">ME Tools Lab · May 2025 · Florida State University</div>
-      <div class="detail-chip-row">
-        <span class="detail-chip">SolidWorks</span><span class="detail-chip">GD&T</span><span class="detail-chip">Thermodynamics</span><span class="detail-chip">Manual Machining</span><span class="detail-chip">Assembly Modeling</span>
+
+      <span class="detail-badge">ME Tools Lab</span>
+
+      <div class="detail-name">
+        Stirling Engine — Analysis, CAD & Fabrication
       </div>
+
+      <div class="detail-meta">
+        ME Tools Lab · May 2025 · Florida State University
+      </div>
+
+      <div class="detail-chip-row">
+        <span class="detail-chip">SolidWorks</span>
+        <span class="detail-chip">Engineering Drawings</span>
+        <span class="detail-chip">Manual Machining</span>
+        <span class="detail-chip">Thermodynamics</span>
+        <span class="detail-chip">Mechanical Assembly</span>
+      </div>
+
     </div>
   </div>
+
   <div class="detail-body">
-    <h3>Project Overview</h3>
-    <p>A complete design-to-build exercise spanning thermodynamic analysis, full SolidWorks CAD modeling, toleranced drawing production, and hands-on fabrication. The finished engine ran under applied heat, validating both the computational model and the dimensional stack-up.</p>
-    <h3>Thermodynamic Analysis</h3>
-    <ul>
-      <li>Analyzed ideal and real Stirling thermodynamic cycles, evaluating a gamma engine at 9.8% thermal efficiency</li>
-      <li>Modeled heat transfer, frictional losses, thermal leakage, and phase lag to explain deviation from ideal performance</li>
-    </ul>
-    <h3>CAD Design & Fabrication</h3>
-    <ul>
-      <li>Modeled all major subsystems in SolidWorks: piston/cylinder assembly, flywheel, displacer, and frame</li>
-      <li>Machined all components from raw stock on manual mill and lathe</li>
-    </ul>
-    <h3>Photos & Media</h3>
-    <div class="media-grid">
-      <img src="Images/Stirling Engine/STR_1.png" alt="SolidWorks CAD Assembly of Stirling Engine" style="width:100%; aspect-ratio:4/3; object-fit:contain; background:#FFFFFF; border-radius:8px; border:1px solid #C8BBC0;">
-      <video controls autoplay muted loop style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:8px; border:1px solid #C8BBC0;">
-        <source src="Images/Stirling Engine/Stirling Engine.MOV" type="video/mp4">
-        Your browser does not support the video tag.
-      </video>
+
+    <!-- ========================================== -->
+    <!-- PROBLEM STATEMENT -->
+    <!-- ========================================== -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      The objective of this project was to translate a Stirling
+      engine design into a fully functioning mechanical system
+      through <strong>3D CAD modeling, engineering drawing
+      development, precision machining, and mechanical
+      assembly.</strong>
+    </p>
+
+    <p>
+      Individual components were modeled in SolidWorks and
+      fabricated in the machine shop before being integrated
+      into a working engine. Dimensional accuracy, component
+      alignment, and unobstructed motion were essential to
+      successful operation.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- PROJECT MOTIVATION -->
+    <!-- ========================================== -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      As part of my Mechanical Engineering Tools Lab course,
+      I sought to develop practical experience in the complete
+      engineering design-to-manufacturing process.
+    </p>
+
+    <p>
+      The project connected computer-aided design with manual
+      manufacturing and demonstrated how engineering drawings,
+      material selection, tolerances, and component fit influence
+      the performance of a physical mechanical system.
+      It also provided a hands-on application of thermodynamics
+      and the conversion of thermal energy into mechanical motion.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- TARGET AUDIENCE -->
+    <!-- ========================================== -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      This project is intended for mechanical engineering
+      students, educators, and engineers interested in
+      mechanical design, precision manufacturing,
+      thermodynamics, and the transition from digital CAD
+      models to functional hardware.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- DESIGN, ANALYSIS, AND TESTING -->
+    <!-- ========================================== -->
+
+    <h3>Design, Analysis, and Testing</h3>
+
+    <h4>Operating Principle</h4>
+
+    <p>
+      A Stirling engine is an externally heated engine that
+      operates through the cyclic expansion and compression
+      of an enclosed working gas.
+    </p>
+
+    <p>
+      The displacer moves the gas between warmer and cooler
+      regions, causing pressure changes that drive the power
+      piston. The connecting linkage and crank convert
+      reciprocating motion into flywheel rotation, while
+      the flywheel helps carry the mechanism through the cycle.
+    </p>
+
+
+    <!-- SOLIDWORKS MODELING -->
+
+    <h4>SolidWorks Component Modeling and Assembly</h4>
+
+    <p>
+      Each individual engine component was modeled in
+      SolidWorks before being integrated into a complete
+      assembly.
+    </p>
+
+    <p>
+      Components included the baseplate, cylinder plate,
+      flywheel, piston and cylinder components, bearing block,
+      crank web, shafts, connecting links, and standard hardware.
+      The assembly and exploded view document how the individual
+      parts interface and how the complete mechanism is constructed.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <a href="Images/Stirling Engine/CAD_Assembly.png"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Stirling Engine/CAD_Assembly.png"
+               alt="SolidWorks Stirling engine assembly"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 1: SolidWorks Assembly.</strong><br>
+          Isometric drawing of the complete Stirling engine
+          assembly, illustrating the relationship between
+          its mechanical subsystems.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <a href="Images/Stirling Engine/Exploded_View.png"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Stirling Engine/Exploded_View.png"
+               alt="Exploded Stirling engine assembly"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 2: Exploded Assembly View.</strong><br>
+          Individual components and numbered callouts documenting
+          their positions within the engine and corresponding
+          to the bill of materials.
+        </figcaption>
+
+      </figure>
+
     </div>
+
+
+    <!-- ENGINEERING DRAWINGS -->
+
+    <h4>Engineering Drawings and Dimensional Tolerances</h4>
+
+    <p>
+      Detailed manufacturing drawings established component
+      dimensions, materials, hole locations, and feature
+      requirements. These drawings provided the specifications
+      for machining and assembly.
+    </p>
+
+    <p>
+      Unless otherwise specified, the general dimensional
+      tolerances established in the assembly drawing were:
+    </p>
+
+    <ul>
+      <li><strong>One decimal place:</strong> ±0.1 in</li>
+      <li><strong>Two decimal places:</strong> ±0.01 in</li>
+      <li><strong>Three decimal places:</strong> ±0.003 in</li>
+      <li><strong>Angular tolerance:</strong> ±0.5°</li>
+    </ul>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <a href="Images/Stirling Engine/Baseplate.png"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Stirling Engine/Baseplate.png"
+               alt="Baseplate engineering drawing"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 3: Baseplate Engineering Drawing.</strong><br>
+          Dimensioned aluminum baseplate establishing the
+          engine's mounting geometry and counterbored hole
+          locations.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <a href="Images/Stirling Engine/Flywheel.png"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Stirling Engine/Flywheel.png"
+               alt="Flywheel engineering drawing"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 4: Flywheel Engineering Drawing.</strong><br>
+          Brass flywheel with a specified diameter of
+          3.400 inches, including sectional views and
+          a threaded feature.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <a href="Images/Stirling Engine/Power_Cylinder.png"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Stirling Engine/Power_Cylinder.png"
+               alt="Power cylinder engineering drawing"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 5: Power Cylinder Engineering Drawing.</strong><br>
+          Brass power cylinder with sectional and orthographic
+          views specifying its internal bore, mounting
+          features, and geometry.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <a href="Images/Stirling Engine/Connector_Link.png"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Stirling Engine/Connector_Link.png"
+               alt="Connector link engineering drawing"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 6: Connector Link Engineering Drawing.</strong><br>
+          Aluminum connector link with specified drilled
+          and reamed features used in the motion-transmission
+          mechanism.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- BILL OF MATERIALS -->
+
+    <h4>Bill of Materials</h4>
+
+    <p>
+      The final assembly drawing package documented
+      <strong>35 distinct bill-of-materials line items</strong>,
+      covering machined components, mechanical hardware,
+      bearings, seals, and the burner assembly.
+    </p>
+
+    <p>
+      The bill of materials provided an organized reference
+      for component identification and assembly.
+    </p>
+
+    <figure style="margin:1.5rem 0;">
+
+      <a href="Images/Stirling Engine/Bill_of_Materials.png"
+         target="_blank" rel="noopener">
+
+        <img src="Images/Stirling Engine/Bill_of_Materials.png"
+             alt="Complete Stirling engine bill of materials"
+             loading="lazy"
+             style="width:100%; height:auto;
+                    border:none; border-radius:8px;">
+      </a>
+
+      <figcaption>
+        <strong>Figure 7: Stirling Engine Bill of Materials.</strong><br>
+        Complete numbered components list with quantities,
+        corresponding to the exploded view shown in Figure 2.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- MACHINING AND MANUFACTURING -->
+
+    <h4>Machining and Manufacturing</h4>
+
+    <p>
+      The custom engine components were manufactured in the
+      machine shop using <strong>manual milling and lathe
+      operations.</strong> The engineering drawings guided
+      the machining process, from stock preparation and
+      feature creation to the finished component geometry.
+    </p>
+
+    <p>
+      The drawings specified aluminum for structural
+      components such as the baseplate and connector link,
+      and brass for the flywheel and power cylinder.
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Milling:</strong>
+        Machining flat surfaces and prismatic components.
+      </li>
+
+      <li>
+        <strong>Turning:</strong>
+        Producing cylindrical and rotationally symmetric
+        features.
+      </li>
+
+      <li>
+        <strong>Drilling, Reaming, and Tapping:</strong>
+        Producing holes and threaded connections as specified
+        in the engineering drawings.
+      </li>
+
+      <li>
+        <strong>Dimensional Accuracy:</strong>
+        Working to drawing specifications and ensuring
+        that parts fit together as intended.
+      </li>
+
+    </ul>
+
+
+    <!-- ASSEMBLY AND TESTING -->
+
+    <h4>Mechanical Assembly and Functional Testing</h4>
+
+    <p>
+      Following fabrication, the individual parts were
+      assembled into the complete mechanical system.
+      Component alignment, piston travel, linkage movement,
+      and flywheel rotation were important considerations
+      during assembly and functional verification.
+    </p>
+
+    <p>
+      The completed engine was brought into operation at
+      the conclusion of the course project.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- FINAL DESIGN -->
+    <!-- ========================================== -->
+
+    <h3>Final Design</h3>
+
+    <p>
+      The final Stirling engine incorporated the machined
+      structural components, brass flywheel, piston and
+      cylinder assemblies, crank, and connecting mechanisms.
+    </p>
+
+    <p>
+      Completing the project demonstrated my ability to
+      take a mechanical system from individual CAD models
+      and detailed engineering drawings through
+      <strong>manufacturing, assembly, and functional
+      operation.</strong>
+    </p>
+
+    <figure style="margin:1.5rem 0;">
+
+      <img src="Images/Stirling Engine/Final_Engine.webp"
+           alt="Completed manufactured Stirling engine"
+           loading="lazy"
+           style="width:100%; max-width:520px;
+                  height:auto; display:block;
+                  margin:0 auto 0.75rem;
+                  border:none; border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 8: Final Manufactured Stirling Engine.</strong><br>
+        The physical engine assembled in the machine shop,
+        showcasing the machined baseplate, flywheel, cylinder,
+        and connecting mechanisms.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- VIDEO DEMONSTRATION -->
+
+    <h4>Mechanical Demonstration</h4>
+
+    <figure style="margin:1.5rem 0;">
+
+      <video controls preload="metadata" playsinline
+             style="width:100%; max-width:400px;
+                    display:block;
+                    margin:0 auto 0.75rem;
+                    border-radius:8px;">
+
+        <source
+          src="Videos/Stirling Engine/Mechanical_Demonstration.mp4"
+          type="video/mp4">
+
+        Your browser does not support HTML5 video.
+
+      </video>
+
+      <figcaption>
+        <strong>Video 1: Stirling Engine Mechanical Motion.</strong><br>
+        Demonstration of the assembled flywheel and connecting
+        mechanisms moving in coordination as the flywheel
+        is manually rotated.
+      </figcaption>
+
+    </figure>
+
+    <h4>Heat-Powered Operational Demonstration</h4>
+
+<figure style="margin:1.5rem 0;">
+
+  <video controls preload="metadata" playsinline
+         style="width:100%; max-width:400px;
+                display:block; margin:0 auto 0.75rem;
+                border-radius:8px;">
+
+    <source
+      src="Videos/Stirling Engine/Heat_Powered_Demonstration.MOV"
+      type="video/mp4">
+
+    Your browser does not support HTML5 video.
+
+  </video>
+
+  <figcaption>
+    <strong>Video 2: Functional Stirling Engine Demonstration.</strong><br>
+    Successful operation of the manufactured Stirling engine
+    under an external heat source, demonstrating the
+    conversion of thermal energy into mechanical motion
+    through the coordinated movement of the pistons,
+    connecting mechanisms, and flywheel.
+  </figcaption>
+
+</figure>
+
+
+    <!-- ========================================== -->
+    <!-- SUPPORTING RESOURCES AND REFERENCES -->
+    <!-- ========================================== -->
+
+    <h3>Supporting Resources and References</h3>
+
+    <h4>Complete SolidWorks Assembly Drawing Package</h4>
+
+    <p>
+      The following drawing package includes the assembled
+      isometric view, exploded view, and complete bill of
+      materials.
+    </p>
+
+    <iframe
+      src="Documents/Stirling Engine/Assembly_Drawings.pdf#page=1&view=Fit"
+      title="Stirling Engine Assembly Drawings"
+      loading="lazy"
+      style="width:100%; height:550px;
+             border:1px solid #C8BBC0;
+             border-radius:8px;">
+    </iframe>
+
+    <p>
+      <a href="Documents/Stirling Engine/Assembly_Drawings.pdf"
+         target="_blank" rel="noopener">
+
+        <strong>Open Complete Assembly Drawings (PDF)</strong>
+
+      </a>
+    </p>
+
+
+    <h4>Individual Component Engineering Drawings</h4>
+
+    <p>
+      A compilation of ten individual SolidWorks drawings
+      documenting component geometry, dimensions, materials,
+      and manufacturing specifications. Selected examples
+      are displayed in the design section above.
+    </p>
+
+    <p>
+      <a href="Documents/Stirling Engine/Component_Drawings.pdf"
+         target="_blank" rel="noopener">
+
+        <strong>Open Individual Component Drawings (PDF)</strong>
+
+      </a>
+    </p>
+
   </div>
 </div>
+
+
+
+
 
 <!-- ========================================== -->
 <!-- 07: WHEELCHAIR DOOR-OPENING ASSISTIVE DEVICE -->
 <!-- ========================================== -->
+
 <div class="detail-page" id="detail-wheelchair">
+
   <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
-    <span class="detail-title-bar">Wheelchair Assistive Device</span>
+
+    <button class="detail-back" onclick="closeDetail()">
+      ← Back to Portfolio
+    </button>
+
+    <span class="detail-title-bar">
+      Wheelchair Assistive Device
+    </span>
+
     <div class="detail-nav-arrows">
-      <a class="detail-arrow-btn" onclick="openDetail('detail-stirling')">← Prev</a>
-      <a class="detail-arrow-btn" onclick="openDetail('detail-hpmi')">Next →</a>
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-stirling')">← Prev</a>
+
+      <a class="detail-arrow-btn"
+         onclick="openDetail('detail-hpmi')">Next →</a>
     </div>
+
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
+
       <span class="detail-badge">Medical Design</span>
-      <div class="detail-name">Wheelchair Door-Opening Assistive Device</div>
-      <div class="detail-meta">ME Tools Lab · May 2025 · Florida State University</div>
-      <div class="detail-chip-row">
-        <span class="detail-chip">SolidWorks</span><span class="detail-chip">Assistive Device Design</span><span class="detail-chip">Decision Matrices</span><span class="detail-chip">Gantt Charts</span>
+
+      <div class="detail-name">
+        Wheelchair Door-Opening Assistive Device
       </div>
+
+      <div class="detail-meta">
+        ME Tools Lab · May 2025 · Florida State University
+      </div>
+
+      <div class="detail-chip-row">
+        <span class="detail-chip">SolidWorks</span>
+        <span class="detail-chip">Assistive Device Design</span>
+        <span class="detail-chip">Decision Matrices</span>
+        <span class="detail-chip">Gantt Charts</span>
+      </div>
+
     </div>
   </div>
+
+
   <div class="detail-body">
-    <h3>Problem Statement & Solution</h3>
-    <p>Designed a mechanical assistive device enabling wheelchair users to open non-automated doors independently, featuring full SolidWorks component modeling and engineering design methodology.</p>
+
+    <!-- ========================================== -->
+    <!-- PROBLEM STATEMENT -->
+    <!-- ========================================== -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      Manual doors can pose significant accessibility
+      challenges for wheelchair users, particularly when
+      reaching, turning a handle, pulling a door open,
+      and maneuvering through the doorway must be
+      performed simultaneously.
+    </p>
+
+    <p>
+      Our team investigated the following design question:
+    </p>
+
+    <p>
+      <strong>
+        How can we develop an affordable, lightweight,
+        and versatile assistive device that helps
+        wheelchair users open non-automated doors
+        independently?
+      </strong>
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- PROJECT MOTIVATION -->
+    <!-- ========================================== -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      As part of our Mechanical Engineering Tools Lab
+      course, we sought to apply the engineering design
+      process to a real-world accessibility problem.
+    </p>
+
+    <p>
+      Our goal was to develop a practical mechanical
+      solution that could improve independent mobility
+      without relying on modifications to buildings or
+      electrically powered door-opening systems.
+    </p>
+
+    <p>
+      The project involved identifying user needs,
+      establishing measurable design objectives,
+      developing alternative concepts, evaluating
+      engineering trade-offs, modeling the preferred
+      design in SolidWorks, and estimating its
+      manufacturing cost and weight.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- TARGET AUDIENCE -->
+    <!-- ========================================== -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      The proposed device was intended primarily for
+      manual wheelchair users who experience difficulty
+      reaching or operating door handles.
+    </p>
+
+    <p>
+      The project is also relevant to assistive technology
+      designers, rehabilitation engineering professionals,
+      and organizations interested in developing affordable
+      accessibility solutions.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- DESIGN, ANALYSIS, AND TESTING -->
+    <!-- ========================================== -->
+
+    <h3>Design, Analysis, and Testing</h3>
+
+
+    <!-- ENGINEERING REQUIREMENTS -->
+
+    <h4>Client Needs and Engineering Requirements</h4>
+
+    <p>
+      Our team translated the identified customer needs
+      into measurable engineering objectives and constraints
+      to guide the development and evaluation of potential
+      design solutions.
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Cost:</strong> Target cost of $50 or less
+        per unit, with a maximum allowable cost of $150.
+      </li>
+
+      <li>
+        <strong>Weight:</strong> No more than 5 pounds.
+      </li>
+
+      <li>
+        <strong>Operating Effort:</strong> No more than
+        10 pounds of force (approximately 44.5 N).
+      </li>
+
+      <li>
+        <strong>Doorway Clearance:</strong> Combined
+        wheelchair and device width of 32 inches or less.
+      </li>
+
+      <li>
+        <strong>Durability:</strong> Target operational
+        lifespan of at least seven years.
+      </li>
+
+      <li>
+        <strong>Compatibility:</strong> Adaptable to
+        common wheelchair configurations and door-handle
+        geometries.
+      </li>
+
+      <li>
+        <strong>Ease of Use:</strong> Intuitive operation
+        with minimal training or assistance.
+      </li>
+
+    </ul>
+
+
+    <!-- PROJECT PLANNING -->
+
+    <h4>Project Planning</h4>
+
+    <p>
+      Our team utilized a Gantt chart to organize
+      information gathering, problem definition,
+      preliminary design, concept evaluation,
+      final design, and project revisions leading
+      up to our final presentation.
+    </p>
+
+    <figure style="margin:1.5rem 0;">
+
+      <img src="Images/Wheelchair/Project_Gantt_Chart.png"
+           alt="Wheelchair project Gantt chart"
+           loading="lazy"
+           style="width:100%; height:auto;
+                  border:none; border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 1: Project Gantt Chart.</strong><br>
+        Project schedule documenting the stages of
+        the engineering design process from April 7
+        through April 24, 2025.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- CONCEPT GENERATION -->
+
+    <h4>Concept Generation and Selection</h4>
+
+    <p>
+      Our team developed ten initial design concepts,
+      incorporating mechanical, electrical, and
+      robotic approaches to improving door accessibility.
+    </p>
+
+    <p>
+      Following preliminary evaluation, we narrowed
+      our alternatives to three primary concepts:
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Modified Cane:</strong>
+        A removable mechanical tool incorporating
+        a custom door-engagement head and wheelchair
+        mounting clips.
+      </li>
+
+      <li>
+        <strong>Robotic Arm:</strong>
+        A powered robotic mechanism intended to
+        manipulate door handles.
+      </li>
+
+      <li>
+        <strong>Pivot Arm:</strong>
+        A wheelchair-mounted mechanical arm intended
+        to push doors open.
+      </li>
+
+    </ul>
+
+    <figure style="margin:1.5rem 0;">
+
+      <img src="Images/Wheelchair/Top_Three_Concepts.png"
+           alt="Top three assistive device concepts"
+           loading="lazy"
+           style="width:100%; height:auto;
+                  border:none; border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 2: Top Three Design Concepts.</strong><br>
+        Preliminary concept sketches representing the
+        modified cane, robotic arm, and pivot arm
+        alternatives.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DECISION MATRIX -->
+
+    <h4>Weighted Decision Matrix</h4>
+
+    <p>
+      A weighted decision matrix was developed to
+      evaluate the three concepts based on safety,
+      cost, weight, durability, size, user effort,
+      and versatility.
+    </p>
+
+    <p>
+      The modified cane received the highest overall
+      weighted score of <strong>107 points</strong>,
+      compared to 86 points for the pivot arm and
+      81 points for the robotic arm.
+    </p>
+
+    <p>
+      The modified cane was selected as the preferred
+      design due to its advantages in estimated cost,
+      weight, versatility, and mechanical simplicity.
+    </p>
+
+    <figure style="margin:1.5rem 0;">
+
+      <img src="Images/Wheelchair/Decision_Matrix.png"
+           alt="Weighted engineering decision matrix"
+           loading="lazy"
+           style="width:100%; height:auto;
+                  border:none; border-radius:8px;">
+
+      <figcaption>
+        <strong>Figure 3: Weighted Concept Decision Matrix.</strong><br>
+        Evaluation of the three primary design
+        alternatives using weighted engineering
+        criteria.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- PRELIMINARY DESIGN -->
+
+    <h4>Preliminary Sketch and CAD Development</h4>
+
+    <p>
+      The selected modified cane concept was refined
+      through dimensioned hand sketches and SolidWorks
+      modeling.
+    </p>
+
+    <p>
+      The proposed geometry incorporated an extended
+      shaft, ergonomic hand grip, and a custom-shaped
+      engagement head intended to interact with
+      different door handles.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Modified_Cane_Sketch.webp"
+             alt="Hand-drawn modified cane concept"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 4: Dimensioned Concept Sketch.</strong><br>
+          Preliminary hand sketch documenting the
+          proposed shaft and engagement-head geometry.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Cane_CAD_Development.webp"
+             alt="SolidWorks cane concept development"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 5: SolidWorks Concept Development.</strong><br>
+          Early CAD development of the proposed shaft,
+          hand grip, and door-engagement mechanism.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- WHEELCHAIR GEOMETRY -->
+
+    <h4>Wheelchair Geometry and Mounting Considerations</h4>
+
+    <p>
+      A reference manual wheelchair CAD model was
+      utilized to investigate potential mounting
+      locations, available space, and integration
+      of the proposed assistive device.
+    </p>
+
+    <p>
+      The dimensioned wheelchair drawing documented
+      the following geometric specifications:
+    </p>
+
+    <ul>
+      <li><strong>Total Width:</strong> 26.693 inches</li>
+      <li><strong>Total Length:</strong> 43.439 inches</li>
+      <li><strong>Total Height:</strong> 37.677 inches</li>
+      <li><strong>Frame Tube Diameter:</strong> 1.024 inches</li>
+    </ul>
+
+    <p>
+      Relative to the project's 32-inch combined-width
+      constraint, the reference wheelchair provided
+      approximately 5.307 inches of nominal total
+      width allowance for the device. Actual installed
+      clearance would require physical verification.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Reference_Wheelchair_CAD.webp"
+             alt="Reference wheelchair CAD model"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 6: Reference Wheelchair CAD Model.</strong><br>
+          Isometric wheelchair model used to evaluate
+          potential mounting configurations and device
+          integration.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <a href="Images/Wheelchair/Wheelchair_Dimensional_Drawing.webp"
+           target="_blank" rel="noopener">
+
+          <img src="Images/Wheelchair/Wheelchair_Dimensional_Drawing.webp"
+               alt="Dimensioned wheelchair engineering drawing"
+               loading="lazy"
+               style="width:100%; aspect-ratio:4/3;
+                      object-fit:contain; border:none;
+                      border-radius:8px;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 7: Wheelchair Engineering Drawing.</strong><br>
+          Dimensioned drawing documenting the wheelchair's
+          overall geometry, frame diameter, and potential
+          mounting regions.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- MATERIAL SELECTION -->
+
+    <h4>Material Selection and Manufacturing Considerations</h4>
+
+    <p>
+      Materials were selected based on estimated cost,
+      weight, accessibility, manufacturability, and
+      intended mechanical functionality.
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>PVC Shaft:</strong>
+        Proposed lightweight structural member
+        for transmitting forces during operation.
+      </li>
+
+      <li>
+        <strong>PETG:</strong>
+        Proposed 3D-printing material for the custom
+        engagement head and wheelchair mounting clips.
+      </li>
+
+      <li>
+        <strong>Rubber Hand Grip:</strong>
+        Intended to improve user comfort and grip.
+      </li>
+
+      <li>
+        <strong>Anti-Slip Rubber Inserts:</strong>
+        Intended to improve traction when interacting
+        with circular door handles.
+      </li>
+
+      <li>
+        <strong>Plastic-Bonding Adhesive:</strong>
+        Proposed joining method for the shaft,
+        grip, and custom head.
+      </li>
+
+    </ul>
+
+
+    <!-- COST AND WEIGHT ANALYSIS -->
+
+    <h4>Estimated Cost and Weight Analysis</h4>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    font-size:0.9rem;">
+
+        <thead>
+
+          <tr style="background:#782F40; color:white;">
+            <th style="padding:0.75rem; text-align:left;">
+              Component
+            </th>
+            <th style="padding:0.75rem;">Estimated Cost</th>
+            <th style="padding:0.75rem;">Estimated Weight</th>
+          </tr>
+
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td style="padding:0.75rem;">PVC Shaft</td>
+            <td style="text-align:center;">$6.84</td>
+            <td style="text-align:center;">1.80 lb</td>
+          </tr>
+
+          <tr style="background:#F6F4F5;">
+            <td style="padding:0.75rem;">
+              3D-Printed Head and Clips
+            </td>
+            <td style="text-align:center;">$11.64</td>
+            <td style="text-align:center;">0.76 lb</td>
+          </tr>
+
+          <tr>
+            <td style="padding:0.75rem;">Rubber Handle</td>
+            <td style="text-align:center;">$5.43</td>
+            <td style="text-align:center;">0.25 lb</td>
+          </tr>
+
+          <tr style="background:#F6F4F5;">
+            <td style="padding:0.75rem;">Adhesive</td>
+            <td style="text-align:center;">$4.51</td>
+            <td style="text-align:center;">Not specified</td>
+          </tr>
+
+          <tr>
+            <td style="padding:0.75rem;">Rubber Inserts</td>
+            <td style="text-align:center;">$0.60</td>
+            <td style="text-align:center;">0.01 lb</td>
+          </tr>
+
+          <tr style="background:#F6F4F5; font-weight:bold;">
+            <td style="padding:0.75rem;">Reported Total</td>
+            <td style="text-align:center;">$29.02</td>
+            <td style="text-align:center;">2.82 lb</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      The preliminary estimated material cost of
+      <strong>$29.02</strong> and reported weight
+      of <strong>2.82 pounds</strong> fell below
+      the established design objectives of $50
+      and 5 pounds, respectively.
+    </p>
+
+    <p>
+      These estimates would require physical
+      prototyping and verification. The cost
+      estimate excludes labor, packaging, and
+      shipping, while adhesive mass was not
+      included in the reported weight.
+    </p>
+
+
+    <!-- MANUFACTURING AND VALIDATION -->
+
+    <h4>Proposed Manufacturing and Validation</h4>
+
+    <p>
+      The proposed manufacturing process involved
+      additively manufacturing the custom PETG
+      components, sourcing commercially available
+      materials, and assembling the mechanical
+      cane and wheelchair mounting system.
+    </p>
+
+    <p>
+      Future prototype testing would be required
+      to evaluate:
+    </p>
+
+    <ul>
+      <li>Compatibility with different door handles.</li>
+      <li>Required operating force.</li>
+      <li>Mounting stability and accessibility.</li>
+      <li>Doorway clearance.</li>
+      <li>Long-term mechanical durability.</li>
+      <li>User comfort and ease of operation.</li>
+    </ul>
+
+
+    <!-- ========================================== -->
+    <!-- FINAL DESIGN -->
+    <!-- ========================================== -->
+
+    <h3>Final Design</h3>
+
+    <p>
+      The final proposed design consisted of a
+      removable, mechanically operated cane
+      incorporating a PVC shaft, rubber hand grip,
+      custom door-engagement head, anti-slip rubber
+      inserts, and two wheelchair mounting clips.
+    </p>
+
+    <p>
+      The device was designed to accommodate selected
+      round knobs, lever-style handles, and pushing
+      or pulling actions. The snap-clip mounting
+      system was intended to allow the cane to be
+      stored on the wheelchair when not in use
+      and removed when needed.
+    </p>
+
+    <h4>Final CAD Models</h4>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Final_Wheelchair_Integration.png"
+             alt="Final assistive device integrated with wheelchair"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 8: Proposed Wheelchair Integration.</strong><br>
+          CAD visualization of the proposed cane
+          mounted to the wheelchair frame using
+          detachable snap clips.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Door_Engagement_Head.png"
+             alt="Custom door-engagement head"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 9: Door-Engagement Head.</strong><br>
+          Custom head geometry incorporating recessed
+          and curved features intended to interact
+          with different door-handle configurations.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Cane_Handle_and_Shaft.png"
+             alt="Cane shaft and ergonomic hand grip"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 10: Cane Shaft and Hand Grip.</strong><br>
+          Extended shaft and rubber grip intended
+          to provide additional reach and control
+          during manual operation.
+        </figcaption>
+
+      </figure>
+
+
+      <figure style="margin:0;">
+
+        <img src="Images/Wheelchair/Snap_Clip_CAD.png"
+             alt="Wheelchair snap-clip mounting mechanism"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3;
+                    object-fit:contain; border:none;
+                    border-radius:8px;">
+
+        <figcaption>
+          <strong>Figure 11: Wheelchair Mounting Clip.</strong><br>
+          Proposed dual snap-clip mechanism intended
+          to secure the cane to the wheelchair frame
+          while allowing convenient removal.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <p>
+      <strong>Project Acknowledgments:</strong>
+      Special thanks to my teammates George Bolles,
+      Nilton DaSilva, Jacob Pinardo, and Jackson Voss
+      for their contributions, collaboration, and
+      dedication throughout this project.
+    </p>
+
+
+    <!-- ========================================== -->
+    <!-- SUPPORTING RESOURCES AND REFERENCES -->
+    <!-- ========================================== -->
+
+    <h3>Supporting Resources and References</h3>
+
+    <h4>Final Project Presentation</h4>
+
+    <p>
+      Our team presented this design project on
+      April 24, 2025, as part of our Mechanical
+      Engineering Tools Lab course.
+    </p>
+
+    <p>
+      The presentation documents the client needs,
+      design objectives, engineering constraints,
+      concept development, decision matrix,
+      material selection, cost and weight estimates,
+      final CAD design, and proposed implementation
+      plan.
+    </p>
+
+    <iframe
+      src="Documents/Wheelchair/Wheelchair_Design_Project_Presentation.pdf#page=1&view=Fit"
+      title="Wheelchair Assistive Device Final Presentation"
+      loading="lazy"
+      style="width:100%; height:550px;
+             border:1px solid #C8BBC0;
+             border-radius:8px;">
+    </iframe>
+
+    <p>
+      <a href="Documents/Wheelchair/Wheelchair_Design_Project_Presentation.pdf"
+         target="_blank" rel="noopener">
+
+        <strong>Open Final Project Presentation (PDF)</strong>
+
+      </a>
+    </p>
+
+
+    <h4>Design References</h4>
+
+    <ul>
+
+      <li>
+        <a href="https://www.access-board.gov/ada/guides/chapter-4-entrances-doors-and-gates/"
+           target="_blank" rel="noopener">
+          U.S. Access Board — Entrances, Doors, and Gates
+        </a>
+      </li>
+
+      <li>
+        <a href="https://www.access-board.gov/ada/guides/chapter-4-accessible-routes/"
+           target="_blank" rel="noopener">
+          U.S. Access Board — Accessible Routes
+        </a>
+      </li>
+
+      <li>
+        <a href="https://grabcad.com/library/wheel-chair-43"
+           target="_blank" rel="noopener">
+          GrabCAD — Reference Wheelchair CAD Model
+        </a>
+      </li>
+
+    </ul>
+
   </div>
 </div>
 
+
+
+
 <!-- ========================================== -->
-<!-- 08: CNT COMPOSITE RESEARCH — HPMI / NASA US-COMP -->
+<!-- 08: CNT COMPOSITE RESEARCH — HPMI / US-COMP -->
 <!-- ========================================== -->
+
 <div class="detail-page" id="detail-hpmi">
+
   <div class="detail-topbar">
     <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
     <span class="detail-title-bar">NASA HPMI Research</span>
+
     <div class="detail-nav-arrows">
       <a class="detail-arrow-btn" onclick="openDetail('detail-wheelchair')">← Prev</a>
       <a class="detail-arrow-btn" onclick="openDetail('detail-bioprinting')">Next →</a>
     </div>
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
-      <span class="detail-badge">NASA Research</span>
-      <div class="detail-name">CNT Composite Research — HPMI / NASA US-COMP</div>
-      <div class="detail-meta">High-Performance Materials Institute · Sep 2024 – Jan 2025</div>
-      <div class="detail-chip-row">
-        <span class="detail-chip">CNT Composites</span><span class="detail-chip">Tensile Testing</span><span class="detail-chip">Aerospace Materials</span>
+
+      <span class="detail-badge">NASA-Supported Research</span>
+
+      <div class="detail-name">
+        Continuous Carbon Nanotube (CNT) Yarn Composite Research
       </div>
+
+      <div class="detail-meta">
+        High-Performance Materials Institute (HPMI) · NASA US-COMP · Sep 2024 – Jan 2025
+      </div>
+
+      <div class="detail-chip-row">
+        <span class="detail-chip">Composite Fabrication</span>
+        <span class="detail-chip">Materials Characterization</span>
+        <span class="detail-chip">Tensile Testing</span>
+        <span class="detail-chip">Resin Density Analysis</span>
+        <span class="detail-chip">Aerospace Materials</span>
+      </div>
+
     </div>
   </div>
+
   <div class="detail-body">
-    <h3>Research Overview</h3>
-    <p>Investigated continuous CNT yarn composites for aerospace structures under NASA US-COMP. Conducted tensile testing, composite fabrication, and resin density analysis.</p>
+
+    <!-- PROBLEM STATEMENT -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      Conventional carbon fiber-reinforced polymers (CFRPs) are widely
+      used in lightweight aerospace structures. The research team at
+      HPMI investigated continuous carbon nanotube (CNT) yarn composites
+      as a potential alternative. A central challenge was translating
+      the properties of CNT yarns into reproducible laminate-scale
+      materials through controlled yarn alignment, resin incorporation,
+      consolidation, and curing.
+    </p>
+
+    <p>
+      My contribution focused on fabricating woven CNT yarn specimens
+      for subsequent composite processing and mechanical testing,
+      characterizing the density of a candidate aerospace resin, and
+      supporting composite specimen preparation.
+    </p>
+
+
+    <!-- PROJECT MOTIVATION -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      I worked with a multidisciplinary research team at the
+      High-Performance Materials Institute at the FAMU-FSU College of
+      Engineering as part of the broader NASA-supported US-COMP research
+      initiative. The team's objective was to develop scalable,
+      high-performance composite materials for next-generation
+      aerospace structures.
+    </p>
+
+    <p>
+      This experience introduced me to the relationship between
+      material processing and properties, including how reinforcement
+      architecture, yarn handling, resin behavior, and specimen
+      preparation affect the quality and consistency of composite
+      test samples.
+    </p>
+
+
+    <!-- TARGET AUDIENCE -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      The broader research is relevant to aerospace engineers,
+      materials scientists, composite manufacturers, and researchers
+      developing lightweight structural materials and scalable
+      fabrication methods.
+    </p>
+
+
+    <!-- DESIGN, ANALYSIS, AND TESTING -->
+
+    <h3>Design, Analysis, and Testing</h3>
+
+    <h4>Continuous CNT Yarn Weaving</h4>
+
+    <p>
+      I used a hand-weaving loom to fabricate woven reinforcement
+      specimens using continuous CNT yarn in both the longitudinal
+      (warp) and transverse (weft) directions.
+    </p>
+
+    <p>
+      The woven architecture was created by interlacing transverse
+      yarns through the aligned longitudinal yarns. Handling the
+      delicate yarns required careful control of alignment, spacing,
+      and tension to maintain the integrity of the reinforcement
+      during fabrication.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+        <a href="Images/HPMI/CNT_Hand_Weaving_Loom.webp"
+           target="_blank" rel="noopener">
+
+          <img src="Images/HPMI/CNT_Hand_Weaving_Loom.webp"
+               alt="Hand-weaving loom holding continuous CNT yarns"
+               loading="lazy"
+               style="display:block; width:100%; height:auto;
+                      border:none; border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 1: CNT Yarn Hand-Weaving Loom.</strong><br>
+          Metal loom used to align the longitudinal CNT yarns
+          and support manual weaving of the transverse yarns.
+        </figcaption>
+      </figure>
+
+      <figure style="margin:0;">
+        <a href="Images/HPMI/CNT_Loom_Yarn_Alignment.webp"
+           target="_blank" rel="noopener">
+
+          <img src="Images/HPMI/CNT_Loom_Yarn_Alignment.webp"
+               alt="Longitudinal and transverse CNT yarn alignment"
+               loading="lazy"
+               style="display:block; width:100%; height:auto;
+                      border:none; border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 2: Yarn Alignment and Interlacing.</strong><br>
+          Longitudinal and transverse CNT yarns during the
+          hand-weaving process.
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <figure style="margin:1.5rem auto; max-width:470px;">
+
+      <a href="Images/HPMI/CNT_Weave_Closeup.webp"
+         target="_blank" rel="noopener">
+
+        <img src="Images/HPMI/CNT_Weave_Closeup.webp"
+             alt="Close-up of woven CNT yarn reinforcement"
+             loading="lazy"
+             style="display:block; width:100%; height:auto;
+                    border:none; border-radius:8px;">
+      </a>
+
+      <figcaption>
+        <strong>Figure 3: Woven CNT Reinforcement Architecture.</strong><br>
+        Close-up of the interlaced CNT warp and weft yarns forming
+        a woven reinforcement intended for composite processing.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- YARN TENSIONING -->
+
+    <h4>Yarn Tensioning and Composite Preparation</h4>
+
+    <p>
+      A square metal tensioning frame was used to hold the yarns
+      in place and maintain tension in the woven reinforcement.
+      The frame helped preserve the arrangement of the yarns
+      in preparation for subsequent resin incorporation and curing.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+
+        <a href="Images/HPMI/CNT_Tension_Frame.webp"
+           target="_blank" rel="noopener">
+
+          <img src="Images/HPMI/CNT_Tension_Frame.webp"
+               alt="Square CNT yarn tensioning frame"
+               loading="lazy"
+               style="display:block; width:100%; height:auto;
+                      border:none; border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 4: CNT Yarn Tensioning Frame.</strong><br>
+          Fixture used to keep the yarns taut and hold the
+          woven reinforcement in position prior to further processing.
+        </figcaption>
+
+      </figure>
+
+      <figure style="margin:0;">
+
+        <a href="Images/HPMI/CNT_Tension_Frame_Closeup.webp"
+           target="_blank" rel="noopener">
+
+          <img src="Images/HPMI/CNT_Tension_Frame_Closeup.webp"
+               alt="Woven CNT reinforcement secured within metal frame"
+               loading="lazy"
+               style="display:block; width:100%; height:auto;
+                      border:none; border-radius:8px;">
+        </a>
+
+        <figcaption>
+          <strong>Figure 5: Framed Woven Reinforcement.</strong><br>
+          Detailed view of the woven region and surrounding
+          yarns held by the metal tensioning frame.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+
+    <!-- RESIN SELECTION -->
+
+    <h4>Resin Selection and Composite Processing</h4>
+
+    <p>
+      AroCy XU 371 cyanate ester resin was used as the polymer
+      matrix for the woven CNT yarn specimens. I contributed
+      to the fabrication and preparation of the specimens,
+      as well as the research team's resin application, curing,
+      and autoclave processing activities.
+    </p>
+
+    <p>
+      These processing steps were intended to produce composite
+      test specimens suitable for subsequent mechanical
+      characterization and evaluation of their structural properties.
+    </p>
+
+
+    <!-- RESIN DENSITY TESTING -->
+
+    <h4>Experimental Resin Density Characterization</h4>
+
+    <p>
+      In a related materials characterization study, I investigated
+      the density of cured and uncured AroCy XU 371 cyanate ester
+      resin using a Mettler Toledo XS104 analytical balance.
+    </p>
+
+    <p>
+      Density measurements were performed using a buoyancy-based
+      approach consistent with Archimedes' principle. The analytical
+      balance was zeroed prior to specimen placement, and repeated
+      measurements were collected to evaluate the consistency and
+      variability of the experimental results.
+    </p>
+
+    <p>
+      The experimental workbook documents ten uncured resin
+      measurements under room-temperature conditions and two
+      batches of cured resin, with five specimens per batch
+      evaluated at room temperature and following a 100°C
+      heating condition.
+    </p>
+
+    <p>
+      During elevated-temperature testing, I also observed visible
+      deformation of the resin. This qualitative observation
+      provided additional insight into the material's behavior
+      under thermal exposure, although the deformation was
+      not quantitatively characterized.
+    </p>
+
+    <ul>
+      <li>
+        <strong>Material:</strong> AroCy XU 371 cyanate ester resin.
+      </li>
+
+      <li>
+        <strong>Equipment:</strong> Mettler Toledo XS104 analytical balance.
+      </li>
+
+      <li>
+        <strong>Measurement method:</strong> Buoyancy-based density
+        characterization using Archimedes' principle.
+      </li>
+
+      <li>
+        <strong>Measured properties:</strong> Mass and density.
+      </li>
+
+      <li>
+        <strong>Data analysis:</strong> Mean density, sample
+        standard deviation, and comparison of experimental conditions.
+      </li>
+    </ul>
+
+
+    <!-- MECHANICAL TESTING -->
+
+    <h4>Mechanical Testing and Specimen Preparation</h4>
+
+    <p>
+      I supported the research team's preparation and tensile testing
+      of composite specimens to characterize their stress–strain
+      response, tensile properties, and Young's modulus.
+    </p>
+
+    <p>
+      My additional laboratory responsibilities included operating
+      a wet saw to cut carbon fiber composite blocks, measuring
+      specimen dimensions, and sanding samples to prepare them
+      for further materials characterization.
+    </p>
+
+    <p>
+      These activities strengthened my understanding of the importance
+      of specimen preparation, dimensional accuracy, and consistency
+      when conducting experimental mechanical testing.
+    </p>
+
+
+    <!-- FINAL RESULTS -->
+
+    <h3>Final Results</h3>
+
+    <h4>Fabricated CNT Composite Specimens</h4>
+
+    <p>
+      My hand-weaving and fabrication efforts produced three
+      individual CNT yarn specimens for the research team.
+      The specimens were prepared using AroCy XU 371 cyanate
+      ester resin for subsequent curing, autoclave processing,
+      and tensile characterization.
+    </p>
+
+    <p>
+      This work contributed to the team's investigation of woven
+      CNT yarn composite manufacturing and mechanical performance.
+      Numerical tensile strength and Young's modulus results for
+      these three specimens are not included in the available
+      documentation.
+    </p>
+
+    <figure style="margin:1.5rem 0;">
+
+      <a href="Images/HPMI/Three_CNT_Composite_Specimens.webp"
+         target="_blank" rel="noopener">
+
+        <img src="Images/HPMI/Three_CNT_Composite_Specimens.webp"
+             alt="Three numbered CNT yarn composite specimens"
+             loading="lazy"
+             style="display:block; width:100%; height:auto;
+                    border:none; border-radius:8px;">
+      </a>
+
+      <figcaption>
+        <br><strong>Figure 6: Three Fabricated CNT Yarn Specimens.</strong><br>
+        Three individually labeled specimens that I produced
+        during my research experience for subsequent composite
+        processing and mechanical characterization.
+      </figcaption>
+
+    </figure>
+
+
+    <!-- RESIN DENSITY RESULTS -->
+
+    <h4>Experimental Resin Density Results</h4>
+
+    <p>
+      The following table summarizes the density measurements
+      obtained from cured and uncured AroCy XU 371 cyanate
+      ester resin. The reported standard deviations represent
+      the variability of the repeated experimental measurements.
+    </p>
+
+    <div style="overflow-x:auto; margin:1.5rem 0;">
+
+      <table style="width:100%; border-collapse:collapse;
+                    font-size:0.88rem; font-variant-numeric:tabular-nums;">
+
+        <thead>
+          <tr style="background:#782F40; color:white;">
+
+            <th scope="col"
+                style="text-align:left; padding:0.65rem;">
+              Resin Condition
+            </th>
+
+            <th scope="col"
+                style="text-align:center; padding:0.65rem;">
+              Samples
+            </th>
+
+            <th scope="col"
+                style="text-align:right; padding:0.65rem;">
+              Mean Density (g/cm³)
+            </th>
+
+            <th scope="col"
+                style="text-align:right; padding:0.65rem;">
+              Standard Deviation (g/cm³)
+            </th>
+
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td style="padding:0.65rem;">
+              Uncured – Room Temperature
+            </td>
+            <td style="text-align:center;">10</td>
+            <td style="text-align:right; padding:0.65rem;">1.2558</td>
+            <td style="text-align:right; padding:0.65rem;">0.0207</td>
+          </tr>
+
+          <tr style="background:#F6F4F5;">
+            <td style="padding:0.65rem;">
+              Cured Batch 1 – Room Temperature
+            </td>
+            <td style="text-align:center;">5</td>
+            <td style="text-align:right; padding:0.65rem;">1.2760</td>
+            <td style="text-align:right; padding:0.65rem;">0.0129</td>
+          </tr>
+
+          <tr>
+            <td style="padding:0.65rem;">
+              Cured Batch 1 – After 100°C Heating
+            </td>
+            <td style="text-align:center;">5</td>
+            <td style="text-align:right; padding:0.65rem;">1.2774</td>
+            <td style="text-align:right; padding:0.65rem;">0.0078</td>
+          </tr>
+
+          <tr style="background:#F6F4F5;">
+            <td style="padding:0.65rem;">
+              Cured Batch 2 – Room Temperature
+            </td>
+            <td style="text-align:center;">5</td>
+            <td style="text-align:right; padding:0.65rem;">1.2854</td>
+            <td style="text-align:right; padding:0.65rem;">0.0027</td>
+          </tr>
+
+          <tr>
+            <td style="padding:0.65rem;">
+              Cured Batch 2 – After 100°C Heating
+            </td>
+            <td style="text-align:center;">5</td>
+            <td style="text-align:right; padding:0.65rem;">1.2806</td>
+            <td style="text-align:right; padding:0.65rem;">0.0055</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+
+    <!-- RESIN DENSITY GRAPH -->
+
+    <figure style="margin:1.5rem 0;">
+
+      <a href="Images/HPMI/Resin_Density_Results.png"
+         target="_blank" rel="noopener">
+
+        <img src="Images/HPMI/Resin_Density_Results.png"
+             alt="Experimental resin density measurements with means and standard deviations"
+             loading="lazy"
+             style="display:block; width:100%; height:auto;
+                    border:none; border-radius:8px;">
+      </a>
+
+      <figcaption>
+        <strong>
+          <br>Figure 7: Experimental AroCy XU 371 Resin Density Measurements.
+        </strong><br>
+
+        Individual experimental measurements, condition means,
+        and error bars representing ±1 sample standard deviation,
+        calculated from the original experimental workbook.
+      </figcaption>
+
+    </figure>
+
+    <p>
+      The uncured resin exhibited an average density of
+      <strong>1.2558 g/cm³</strong>. The cured resin demonstrated
+      higher mean densities across the recorded experimental conditions.
+    </p>
+
+    <p>
+      Following the 100°C heating condition, Batch 1 exhibited
+      a small increase in average density of 0.0014 g/cm³,
+      while Batch 2 exhibited a decrease of 0.0048 g/cm³.
+      Because the direction of the change was not consistent
+      between batches, these results alone do not establish
+      a definitive relationship between temperature and density.
+    </p>
+
+    <p>
+      The experimental workbook records a heating condition
+      of 100°C; however, the exact temperature at which the
+      subsequent density measurements were performed is not
+      confirmed in the recorded data.
+    </p>
+
+
+    <!-- TECHNICAL SKILLS -->
+
+    <h4>Technical Skills Developed</h4>
+
+    <ul>
+      <li>Carbon nanotube yarn handling and composite fabrication</li>
+      <li>Composite reinforcement architecture and yarn alignment</li>
+      <li>Resin characterization and density measurement</li>
+      <li>Analytical balance operation</li>
+      <li>Composite curing and autoclave processing</li>
+      <li>Mechanical testing and tensile characterization</li>
+      <li>Wet saw operation and composite specimen preparation</li>
+      <li>Dimensional measurement and surface preparation</li>
+      <li>Experimental data collection and statistical analysis</li>
+      <li>Collaboration within a multidisciplinary research environment</li>
+    </ul>
+
+
+    <!-- ACKNOWLEDGMENTS -->
+
+    <h4>Research Acknowledgments</h4>
+
+    <p>
+      A special thank you to <strong>Cecil Evers</strong>,
+      the graduate student I worked under, for his invaluable
+      mentorship and guidance; <strong>Peter Fasano</strong>
+      for his collaboration and support in the laboratory;
+      and my research advisor, <strong>Dr. Richard Liang</strong>,
+      for the opportunity to contribute to this research and
+      develop my skills in advanced materials and composite
+      manufacturing.
+    </p>
+
+
+    <!-- SUPPORTING RESOURCES -->
+
+    <h3>Supporting Resources and References</h3>
+
+    <h4>Experimental Resin Testing Workbook</h4>
+
+    <p>
+      The original experimental workbook contains the cured
+      and uncured resin measurements, mass and density records,
+      experimental conditions, and calculated averages and
+      standard deviations.
+    </p>
+
+    <a href="Documents/HPMI/HPMI_Resin_Testing.xlsx"
+       download="HPMI_Resin_Testing.xlsx"
+       style="display:inline-block;
+              background:#782F40;
+              color:white;
+              padding:12px 20px;
+              margin:0.5rem 0 1.5rem;
+              border-radius:6px;
+              text-decoration:none;
+              font-weight:600;">
+
+      Download Original Resin Testing Data (Excel)
+
+    </a>
+
+
+    <!-- SUPPORTING RESEARCH POSTERS -->
+
+    <h4>Prior HPMI Research and Conference Posters</h4>
+
+    <p>
+      The following conference posters document the broader
+      research team's investigations into the development of
+      scalable continuous CNT yarn composite laminates.
+    </p>
+
+    <p>
+      These posters were presented prior to my research experience
+      and are included to provide technical background and context.
+      The experimental findings and authorship belong to the
+      credited researchers and are not presented as the results
+      of my individual specimens.
+    </p>
+
+    <figure style="margin:1.5rem 0;">
+
+      <a href="Images/HPMI/SAMPE_2023_CNT_Research_Poster.webp"
+         target="_blank" rel="noopener">
+
+        <img src="Images/HPMI/SAMPE_2023_CNT_Research_Poster.webp"
+             alt="Continuous CNT Yarn Scaled-up High-Strength Composite Laminates research poster"
+             loading="lazy"
+             style="display:block; width:100%; height:auto;
+                    border:none; border-radius:8px;">
+      </a>
+
+      <figcaption>
+
+        <strong>
+          Figure 8: Continuous CNT Yarn Scaled-up High-Strength
+          Composite Laminates.
+        </strong><br>
+
+        Cecil Evers, Bailee Ku, Kaylee Thagard, and Richard Liang.
+        Presented at SAMPE Carolinas, Tallahassee, Florida,
+        February 22–23, 2023.
+
+        <br><br>
+
+        The poster documents previous research into scalable
+        CNT composite fabrication, resin selection, curing
+        techniques, and tensile properties relative to
+        conventional carbon fiber-reinforced polymers.
+
+      </figcaption>
+
+    </figure>
+
+
+    <figure style="margin:1.5rem auto; max-width:660px;">
+
+      <a href="Images/HPMI/SAMPE_2024_CNT_Research_Poster.webp"
+         target="_blank" rel="noopener">
+
+        <img src="Images/HPMI/SAMPE_2024_CNT_Research_Poster.webp"
+             alt="Scalable Composite Laminates Using Continuous Carbon Nanotube Yarns research poster"
+             loading="lazy"
+             style="display:block; width:100%; height:auto;
+                    border:none; border-radius:8px;">
+      </a>
+
+      <figcaption>
+
+        <strong>
+          Figure 9: Scalable Composite Laminates Using
+          Continuous Carbon Nanotube Yarns.
+        </strong><br>
+
+        Cecil Evers and Richard Liang.
+        Presented at SAMPE Conference 24, Belfast, 2024.
+
+        <br><br>
+
+        The poster summarizes prior investigations into
+        scalable composite manufacturing, yarn densification,
+        tensile properties, and multifunctional performance
+        of continuous CNT yarn composite laminates.
+
+      </figcaption>
+
+    </figure>
+
   </div>
+
 </div>
 
+
+
+
+
+
 <!-- ========================================== -->
-<!-- 09: 3D BIOPRINTING SYNTHESIS -->
+<!-- 09: 3D BIOPRINTING RESEARCH ESSAYS -->
 <!-- ========================================== -->
+
 <div class="detail-page" id="detail-bioprinting">
+
   <div class="detail-topbar">
-    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
+    <button class="detail-back" onclick="closeDetail()">
+      ← Back to Portfolio
+    </button>
+
     <span class="detail-title-bar">3D Bioprinting Research</span>
+
     <div class="detail-nav-arrows">
       <a class="detail-arrow-btn" onclick="openDetail('detail-hpmi')">← Prev</a>
       <a class="detail-arrow-btn" onclick="openDetail('detail-biomech-brain')">Next →</a>
     </div>
   </div>
+
   <div class="detail-hero">
     <div class="detail-inner">
-      <span class="detail-badge">Biomedical Research</span>
-      <div class="detail-name">3D Bioprinting Applications — Research Paper</div>
+
+      <span class="detail-badge">
+        Biomedical Research &amp; Technical Writing
+      </span>
+
+      <div class="detail-name">
+        The Ethics and Applications of 3D Bioprinting Tissues and Organs
+      </div>
+
+      <div class="detail-meta">
+        Benjamin Lewis · Composition Coursework · February–March 2024
+      </div>
+
+      <div class="detail-chip-row">
+        <span class="detail-chip">Additive Manufacturing</span>
+        <span class="detail-chip">Tissue Engineering</span>
+        <span class="detail-chip">Biomaterials</span>
+        <span class="detail-chip">Regenerative Medicine</span>
+        <span class="detail-chip">Technical Writing</span>
+      </div>
+
     </div>
   </div>
+
   <div class="detail-body">
-    <h3>Overview</h3>
-    <p>Investigated 3D bioprinting applications for tissue architecture replication, organoid platforms, and ECM models in personalized healthcare.</p>
+
+    <!-- PROBLEM STATEMENT -->
+
+    <h3>Problem Statement</h3>
+
+    <p>
+      The shortage of donor organs and the need for more representative
+      models of human tissue motivate research into three-dimensional
+      (3D) bioprinting. By depositing living cells alongside supportive
+      biomaterials, researchers seek to recreate aspects of tissue
+      architecture and function.
+    </p>
+
+    <p>
+      Developing viable, mechanically stable, and vascularized constructs
+      remains a major engineering challenge, particularly in the
+      fabrication of complex tissues and organs.
+    </p>
+
+
+    <!-- PROJECT MOTIVATION -->
+
+    <h3>Project Motivation</h3>
+
+    <p>
+      My interest in additive manufacturing and its potential to improve
+      healthcare inspired me to investigate how 3D printing could be
+      applied to living tissues. I wanted to understand the intersection
+      of engineering, biomaterials, biology, and personalized medicine,
+      as well as the ethical challenges associated with translating
+      emerging technologies into patient care.
+    </p>
+
+    <p>
+      For my composition coursework, I authored two complementary papers:
+      an investigative field essay examining the technology and its
+      applications, and a rhetorical analysis evaluating how researchers
+      communicate scientific developments and ethical concerns.
+    </p>
+
+
+    <!-- TARGET AUDIENCE -->
+
+    <h3>Target Audience</h3>
+
+    <p>
+      Biomedical and mechanical engineers, materials scientists,
+      healthcare professionals, and students interested in additive
+      manufacturing, tissue engineering, and regenerative medicine.
+    </p>
+
+
+    <!-- RESEARCH METHODOLOGY AND ANALYSIS -->
+
+    <h3>Research Methodology and Analysis</h3>
+
+    <p>
+      I conducted a literature-based investigation of peer-reviewed
+      research, technical reviews, and an expert interview. I examined
+      fabrication methods, bioink properties, tissue models,
+      therapeutic applications, and ethical considerations.
+      This project was a scholarly research and writing exercise
+      rather than an experimental laboratory study.
+    </p>
+
+
+    <!-- BIOPRINTING PRINCIPLES -->
+
+    <h4>3D Bioprinting Principles and Bioinks</h4>
+
+    <p>
+      Extrusion-based bioprinting deposits cell-containing bioinks
+      in controlled patterns. Hydrogels can provide an environment
+      for cells while supporting the printed structure.
+    </p>
+
+    <p>
+      A central design trade-off involves achieving sufficient
+      printability, shape fidelity, and mechanical stability without
+      compromising cell viability. Bioink composition, flow behavior,
+      and deposition parameters influence the resulting construct
+      (<a href="https://doi.org/10.1002/adhm.201901648"
+          target="_blank" rel="noopener">Cui et al., 2020</a>;
+      <a href="https://doi.org/10.1016/j.jpha.2021.02.001"
+         target="_blank" rel="noopener">Naghieh &amp; Chen, 2021</a>).
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <!-- FIGURE 1 -->
+
+      <figure style="margin:0;">
+
+        <a href="Images/Bioprinting/BioBot_1_Bioprinter.jpg"
+           target="_blank" rel="noopener">
+
+          <img
+            src="Images/Bioprinting/BioBot_1_Bioprinter.jpg"
+            alt="BioBot 1 desktop 3D bioprinter"
+            loading="lazy"
+            style="display:block; width:100%; height:auto; border:none; border-radius:8px;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 1: Desktop 3D Bioprinter.</strong><br>
+
+          A BioBot 1 illustrating an extrusion-based
+          bioprinting platform.
+
+          <br>
+
+          <small>
+            Image: Dannycabrera, 2015.
+            <a href="https://commons.wikimedia.org/wiki/File:Biobot_1_edited.jpg"
+               target="_blank" rel="noopener">Source</a> |
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank" rel="noopener">CC BY-SA 4.0</a>
+          </small>
+        </figcaption>
+
+      </figure>
+
+
+      <!-- FIGURE 2 -->
+
+      <figure style="margin:0;">
+
+        <a href="Images/Bioprinting/Bioprinting_Laboratory.jpg"
+           target="_blank" rel="noopener">
+
+          <img
+            src="Images/Bioprinting/Bioprinting_Laboratory.jpg"
+            alt="Bioprinting equipment in an Organovo laboratory"
+            loading="lazy"
+            style="display:block; width:100%; height:auto; border:none; border-radius:8px;">
+
+        </a>
+
+        <figcaption>
+          <strong>Figure 2: Bioprinting Laboratory.</strong><br>
+
+          An example of bioprinting equipment used in
+          tissue engineering research.
+
+          <br>
+
+          <small>
+            Image: Organovo, published by NIH/NCATS, 2012.
+            <a href="https://commons.wikimedia.org/wiki/File:3-D_Bioprinting.jpg"
+               target="_blank" rel="noopener">
+              Source and rights information
+            </a>
+          </small>
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+    <p>
+      <a href="https://doi.org/10.1016/j.jpha.2021.02.001"
+         target="_blank" rel="noopener">
+        View the original printability research and figures
+        by Naghieh and Chen.
+      </a>
+    </p>
+
+
+    <!-- ORGANOIDS -->
+
+    <h4>Organoids and Tissue Vascularization</h4>
+
+    <p>
+      Organoids are three-dimensional cellular models that reproduce
+      selected features of organ structure and function. They provide
+      opportunities to investigate development, disease, and potential
+      treatments, but they do not constitute fully functional
+      transplantable organs.
+    </p>
+
+    <p>
+      Their development also highlights the challenge of supplying
+      oxygen and nutrients throughout larger living constructs.
+    </p>
+
+
+    <!-- FIGURE 3 -->
+
+    <figure style="margin:1.5rem auto; max-width:650px;">
+
+      <a href="Images/Bioprinting/Human_Brain_Organoid.jpg"
+         target="_blank" rel="noopener">
+
+        <img
+          src="Images/Bioprinting/Human_Brain_Organoid.jpg"
+          alt="Fluorescence microscopy of a human brain organoid"
+          loading="lazy"
+          style="display:block; width:100%; height:auto; border:none; border-radius:8px;">
+
+      </a>
+
+      <figcaption>
+        <strong>Figure 3: Human Brain Organoid.</strong><br>
+
+        A fluorescently stained section of a human brain organoid,
+        illustrating the cellular organization of a three-dimensional
+        tissue model. This image illustrates an organoid and does
+        not establish that the specimen was bioprinted.
+
+        <br>
+
+        <small>
+          Image: Nreis1, 2023.
+          <a href="https://commons.wikimedia.org/wiki/File:Human_Brain_Organoid.jpg"
+             target="_blank" rel="noopener">Source</a> |
+          <a href="https://creativecommons.org/licenses/by/4.0/"
+             target="_blank" rel="noopener">CC BY 4.0</a>
+        </small>
+
+      </figcaption>
+
+    </figure>
+
+
+    <!-- SWIFT BIOPRINTING -->
+
+    <h4>Sacrificial Writing into Functional Tissue (SWIFT)</h4>
+
+    <p>
+      I explored sacrificial writing into functional tissue (SWIFT),
+      a fabrication technique discussed in the Wyss Institute's
+      <em>Disruptive: 3D Bioprinting</em> podcast.
+    </p>
+
+    <p>
+      The approach uses a densely packed matrix of living cellular
+      building blocks and a removable sacrificial ink to create
+      perfusable channels. This addresses a key limitation in
+      the fabrication of thick living tissues by providing
+      pathways for fluid transport
+      (<a href="https://doi.org/10.1126/sciadv.aaw2459"
+          target="_blank" rel="noopener">Skylar-Scott et al., 2019</a>).
+    </p>
+
+    <p>
+      A related study by researchers associated with the Wyss Institute
+      illustrates how engineered, perfusable kidney-tissue models
+      can be created through sacrificial printing and cell culture.
+    </p>
+
+
+    <!-- FIGURE 4 -->
+
+    <figure style="margin:1.5rem 0;">
+
+      <a href="Images/Bioprinting/Perfusable_Renal_Tubule_Figure1.jpg"
+         target="_blank" rel="noopener">
+
+        <img
+          src="Images/Bioprinting/Perfusable_Renal_Tubule_Figure1.jpg"
+          alt="Fabrication process for a perfusable renal proximal tubule model"
+          loading="lazy"
+          style="display:block; width:100%; height:auto; border:none; border-radius:8px;">
+
+      </a>
+
+      <figcaption>
+
+        <strong>
+          Figure 4: Fabrication of a Perfusable Renal Proximal Tubule Model.
+        </strong>
+
+        <br>
+
+        The researchers printed a sacrificial template in an
+        extracellular matrix and formed a cell-lined channel
+        representing part of the kidney's nephron. This illustrates
+        an engineered tissue model rather than a complete kidney
+        or the SWIFT experiment itself.
+
+        <br>
+
+        <small>
+          Reproduced from Homan et al. (2016),
+          <em>Scientific Reports</em>, 6, 34845, original Figure 1.
+          <a href="https://doi.org/10.1038/srep34845"
+             target="_blank" rel="noopener">Original Article</a> |
+          <a href="https://creativecommons.org/licenses/by/4.0/"
+             target="_blank" rel="noopener">CC BY 4.0</a>.
+          Unmodified figure.
+        </small>
+
+      </figcaption>
+
+    </figure>
+
+
+    <!-- DISEASE MODELING -->
+
+    <h4>Disease Modeling and Drug Screening</h4>
+
+    <p>
+      Patient-derived organoids offer a way to study variation
+      in individual drug responses. By developing tissue models
+      from patient-derived cells, researchers can investigate
+      potential treatments in a controlled laboratory environment.
+    </p>
+
+    <p>
+      I examined Jiang et al. (2020), whose automated organoid
+      platform reported greater than 80% screening accuracy
+      in a study involving 21 patients. These findings illustrate
+      the potential of patient-specific models for drug screening,
+      rather than establishing universal clinical predictive accuracy.
+    </p>
+
+    <p>
+      <a href="https://doi.org/10.1016/j.xcrm.2020.100161"
+         target="_blank" rel="noopener">
+        Read the original study and view its organoid platform figures.
+      </a>
+    </p>
+
+
+    <!-- FIGURE 5 -->
+
+    <figure style="margin:1.5rem auto; max-width:650px;">
+
+      <a href="Images/Bioprinting/Retinal_Tissue_Model.jpg"
+         target="_blank" rel="noopener">
+
+        <img
+          src="Images/Bioprinting/Retinal_Tissue_Model.jpg"
+          alt="Bioprinted three-dimensional blood-retina barrier tissue model"
+          loading="lazy"
+          style="display:block; width:100%; height:auto; border:none; border-radius:8px;">
+
+      </a>
+
+      <figcaption>
+
+        <strong>
+          Figure 5: Bioprinted Blood-Retina Barrier Tissue Model.
+        </strong>
+
+        <br>
+
+        An additional example of engineered human tissue used to
+        investigate physiology and disease. This image is independent
+        of the Jiang et al. study.
+
+        <br>
+
+        <small>
+          Image: Min Jae Song and Kapil Bharti, NIH/NEI, 2018.
+          <a href="https://commons.wikimedia.org/wiki/File:3-D_Bioprinting_(42479582471).jpg"
+             target="_blank" rel="noopener">
+            Source and rights information
+          </a>
+        </small>
+
+      </figcaption>
+
+    </figure>
+
+
+    <!-- ETHICAL CONSIDERATIONS -->
+
+    <h4>Ethical and Regulatory Considerations</h4>
+
+    <p>
+      In addition to investigating the scientific and engineering
+      applications of 3D bioprinting, I examined the ethical
+      considerations associated with developing patient-specific
+      tissues and organs.
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Patient Consent:</strong>
+        Ensuring that patients understand and consent to the collection,
+        use, and manipulation of their biological materials.
+      </li>
+
+      <li>
+        <strong>Cell Sourcing:</strong>
+        Evaluating the ethical and technical considerations associated
+        with obtaining living cells for bioprinting.
+      </li>
+
+      <li>
+        <strong>Biological Data:</strong>
+        Addressing the ownership, privacy, and use of
+        patient-derived biological information.
+      </li>
+
+      <li>
+        <strong>Patient Safety:</strong>
+        Evaluating potential adverse biological responses,
+        long-term performance, and treatment risks.
+      </li>
+
+      <li>
+        <strong>Regulatory Considerations:</strong>
+        Establishing appropriate evaluation procedures and
+        standards for emerging personalized medical technologies.
+      </li>
+
+    </ul>
+
+    <p>
+      I analyzed these issues through the work of
+      <a href="https://doi.org/10.1007/s11948-017-9874-6"
+         target="_blank" rel="noopener">Gilbert et al. (2018)</a>,
+      recognizing that technological feasibility alone does not
+      establish clinical readiness.
+    </p>
+
+
+    <!-- RHETORICAL ANALYSIS -->
+
+    <h4>Rhetorical Analysis</h4>
+
+    <p>
+      In my second essay, I compared two different forms of
+      scientific communication: the Wyss Institute's expert-interview
+      podcast,
+      <a href="https://wyss.harvard.edu/media-post/disruptive-3d-bioprinting/"
+         target="_blank" rel="noopener">
+        <em>Disruptive: 3D Bioprinting</em>
+      </a>,
+      and Gilbert et al.'s peer-reviewed article,
+      <em>Print Me an Organ? Ethical and Regulatory Issues
+      Emerging from 3D Bioprinting in Medicine.</em>
+    </p>
+
+    <ul>
+
+      <li>
+        <strong>Podcast:</strong>
+        Expert credibility, timeliness, and a conversational
+        interview format help communicate complex technical
+        developments to listeners.
+      </li>
+
+      <li>
+        <strong>Scholarly Article:</strong>
+        Logical reasoning, rhetorical questions, risk-benefit
+        analysis, and appeals to patient safety encourage a
+        more critical examination of the subject.
+      </li>
+
+    </ul>
+
+    <p>
+      I concluded that the podcast was particularly effective
+      at making the research approachable and engaging,
+      while the scholarly article provided a more detailed
+      examination of ethical and regulatory concerns.
+    </p>
+
+
+    <!-- FINAL RESULTS -->
+
+    <h3>Final Results</h3>
+
+    <p>
+      I completed two research-based essays that strengthened
+      my understanding of additive manufacturing, biomaterials,
+      tissue engineering, and the communication of emerging
+      biomedical technologies.
+    </p>
+
+    <p>
+      Through this investigation, I developed a greater appreciation
+      for the relationship between material selection,
+      manufacturing processes, biological compatibility,
+      and the functional requirements of engineered tissues.
+    </p>
+
+    <p>
+      This project also reinforced my interest in applying
+      mechanical engineering and materials science to the
+      development of medical technologies that can positively
+      impact patients.
+    </p>
+
+    <p>
+      The figures and quantitative findings on this page are
+      attributed to the original researchers and photographers.
+      My own contribution was the literature review, analysis,
+      and written synthesis.
+    </p>
+
+
+    <!-- SUPPORTING RESOURCES -->
+
+    <h3>Supporting Resources and References</h3>
+
+
+    <!-- INVESTIGATIVE ESSAY -->
+
+    <h4>Investigative Field Essay</h4>
+
+    <p>
+      <em>The Ethics and Applications of 3D Bioprinting Tissues and Organs.</em>
+      February 20, 2024.
+    </p>
+
+    <p>
+
+      <a href="Documents/Bioprinting/Investigative_Field_Essay_3D_Bioprinting.pdf"
+         target="_blank" rel="noopener">
+
+        <strong>Read Investigative Field Essay (PDF)</strong>
+
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="Documents/Bioprinting/Investigative_Field_Essay_3D_Bioprinting.pdf"
+         download>
+        Download PDF
+      </a>
+
+    </p>
+
+    <details style="margin:1rem 0;">
+
+      <summary style="cursor:pointer;">
+        Preview Investigative Field Essay
+      </summary>
+
+      <iframe
+        src="Documents/Bioprinting/Investigative_Field_Essay_3D_Bioprinting.pdf"
+        title="Investigative Field Essay by Benjamin Lewis"
+        loading="lazy"
+        style="display:block; width:100%; height:600px; border:1px solid #ccc; border-radius:8px; margin-top:0.75rem;">
+      </iframe>
+
+    </details>
+
+
+    <!-- RHETORICAL ANALYSIS ESSAY -->
+
+    <h4>Rhetorical Analysis Essay</h4>
+
+    <p>
+      <em>Rhetorical Analysis: 3D Bioprinting.</em>
+      March 24, 2024.
+    </p>
+
+    <p>
+
+      <a href="Documents/Bioprinting/Rhetorical_Analysis_3D_Bioprinting.pdf"
+         target="_blank" rel="noopener">
+
+        <strong>Read Rhetorical Analysis (PDF)</strong>
+
+      </a>
+
+      &nbsp; | &nbsp;
+
+      <a href="Documents/Bioprinting/Rhetorical_Analysis_3D_Bioprinting.pdf"
+         download>
+        Download PDF
+      </a>
+
+    </p>
+
+    <details style="margin:1rem 0;">
+
+      <summary style="cursor:pointer;">
+        Preview Rhetorical Analysis
+      </summary>
+
+      <iframe
+        src="Documents/Bioprinting/Rhetorical_Analysis_3D_Bioprinting.pdf"
+        title="Rhetorical Analysis by Benjamin Lewis"
+        loading="lazy"
+        style="display:block; width:100%; height:600px; border:1px solid #ccc; border-radius:8px; margin-top:0.75rem;">
+      </iframe>
+
+    </details>
+
+
+    <!-- ORIGINAL REFERENCES -->
+
+    <h4>Original Essay Sources</h4>
+
+    <ul>
+
+      <li>
+        Cui, X., et al. (2020).
+        <a href="https://doi.org/10.1002/adhm.201901648"
+           target="_blank" rel="noopener">
+          Advances in Extrusion 3D Bioprinting:
+          A Focus on Multicomponent Hydrogel-Based Bioinks.
+        </a>
+        <em>Advanced Healthcare Materials.</em>
+      </li>
+
+      <li>
+        Fang, Y., et al. (2022).
+        <a href="https://doi.org/10.1016/j.cjmeam.2022.100011"
+           target="_blank" rel="noopener">
+          Advances in 3D Bioprinting.
+        </a>
+        <em>
+          Chinese Journal of Mechanical Engineering:
+          Additive Manufacturing Frontiers.
+        </em>
+      </li>
+
+      <li>
+        Gilbert, F., et al. (2018).
+        <a href="https://doi.org/10.1007/s11948-017-9874-6"
+           target="_blank" rel="noopener">
+          Print Me an Organ? Ethical and Regulatory Issues
+          Emerging from 3D Bioprinting in Medicine.
+        </a>
+        <em>Science and Engineering Ethics.</em>
+      </li>
+
+      <li>
+        Jiang, S., et al. (2020).
+        <a href="https://doi.org/10.1016/j.xcrm.2020.100161"
+           target="_blank" rel="noopener">
+          An Automated Organoid Platform with Inter-Organoid
+          Homogeneity and Inter-Patient Heterogeneity.
+        </a>
+        <em>Cell Reports Medicine.</em>
+      </li>
+
+      <li>
+        Jones, T. (2019).
+        <a href="https://www.youtube.com/watch?v=uHbn7wLN_3k"
+           target="_blank" rel="noopener">
+          How to 3D Print Human Tissue.
+        </a>
+        TED-Ed.
+      </li>
+
+      <li>
+        Naghieh, S., &amp; Chen, X. (2021).
+        <a href="https://doi.org/10.1016/j.jpha.2021.02.001"
+           target="_blank" rel="noopener">
+          Printability—A Key Issue in Extrusion-Based Bioprinting.
+        </a>
+        <em>Journal of Pharmaceutical Analysis.</em>
+      </li>
+
+      <li>
+        Wyss Institute at Harvard University. (2019).
+        <a href="https://wyss.harvard.edu/media-post/disruptive-3d-bioprinting/"
+           target="_blank" rel="noopener">
+          Disruptive: 3D Bioprinting.
+        </a>
+        Podcast.
+      </li>
+
+    </ul>
+
+
+    <!-- SUPPLEMENTARY REFERENCES -->
+
+    <h4>Supplementary Research Sources</h4>
+
+    <ul>
+
+      <li>
+        Homan, K. A., et al. (2016).
+        <a href="https://doi.org/10.1038/srep34845"
+           target="_blank" rel="noopener">
+          Bioprinting of 3D Convoluted Renal Proximal Tubules
+          on Perfusable Chips.
+        </a>
+        <em>Scientific Reports</em>, 6, 34845.
+      </li>
+
+      <li>
+        Skylar-Scott, M. A., et al. (2019).
+        <a href="https://doi.org/10.1126/sciadv.aaw2459"
+           target="_blank" rel="noopener">
+          Biomanufacturing of Organ-Specific Tissues with High
+          Cellular Density and Embedded Vascular Channels.
+        </a>
+        <em>Science Advances.</em>
+      </li>
+
+    </ul>
+
+    <p>
+
+      <small>
+        Image credits and reuse permissions are provided with
+        each figure. All figures depict published research or
+        illustrative third-party equipment and tissue models.
+      </small>
+
+    </p>
+
   </div>
 </div>
+
+
+
 
 <!-- ═══════════════════════════ SKILL SHOWCASE PAGE ═══════════════════════════ -->
 <div class="detail-page" id="detail-skills-showcase">
@@ -909,13 +6270,13 @@
   <div class="hero-inner">
     <div class="hero-eyebrow">Seeking Summer 2027 Internship</div>
     <h1 class="hero-name">Benjamin<br><span class="accent">Lewis</span></h1>
-    <p class="hero-title">Mechanical Engineering Junior at Florida State University<br>GPA 3.50 · Dean's List</p>
+    <p class="hero-title">Mechanical Engineering Junior at Florida State University<br>GPA 3.48 · EUREKA Fellow · Dean's List</p>
     <p class="hero-tagline">Bridging design-driven engineering with purposeful innovation.</p>
     <div class="hero-pills">
       <span class="pill">CAD / Product Design</span>
-      <span class="pill">Medical Technology</span>
-      <span class="pill">Industrial Automation</span>
       <span class="pill">Materials Science</span>
+      <span class="pill">Industrial Automation</span>
+      <span class="pill">Medical Technology</span>
     </div>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View My Projects →</a>
@@ -1003,8 +6364,8 @@
           <a class="skill-tag tier-3years" onclick="openSkillShowcase('Toleranced Drawings')">Toleranced Drawings</a>
           <a class="skill-tag tier-2years" onclick="openSkillShowcase('Parametric Modeling')">Parametric Modeling</a>
           <a class="skill-tag tier-2years" onclick="openSkillShowcase('GD&T')">GD&amp;T</a>
-          <a class="skill-tag tier-2years" onclick="openSkillShowcase('AutoCAD')">AutoCAD</a>
-          <a class="skill-tag tier-2years" onclick="openSkillShowcase('Fusion 360')">Fusion 360</a>
+          <a class="skill-tag tier-2years" onclick="openSkillShowcase('Autodesk AutoCAD')">AutoCAD</a>
+          <a class="skill-tag tier-2years" onclick="openSkillShowcase('Autodesk Fusion 360')">Fusion 360</a>
           <a class="skill-tag tier-1year" onclick="openSkillShowcase('ANSYS Mechanical')">ANSYS Mechanical</a>
           <a class="skill-tag tier-1year" onclick="openSkillShowcase('DFM')">Design for Manufacturing (DFM)</a>
           <a class="skill-tag tier-1year" onclick="openSkillShowcase('Tolerance Stack-up Analysis')">Tolerance Stack-up Analysis</a>
@@ -1134,7 +6495,7 @@
 <!-- Elbow Actuated Arm - GRiP -->
 <div class="project-card" onclick="openDetail('detail-elbow-arm')">
   <div class="project-header" style="background-image: url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=600&q=80');">
-    <div class="project-num">03</div>
+    <div class="project-num">04</div>
     <span class="project-badge">Assistive Tech</span>
     <div class="project-title">Elbow Actuated Arm — GRiP</div>
   </div>
@@ -1149,29 +6510,11 @@
   </div>
 </div>
 
-<!-- Alignr — AI Internship Matching Platform -->
-<div class="project-card" onclick="openDetail('detail-alignr')">
-  <div class="project-header" style="background-image: url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80');">
-    <div class="project-num">04</div>
-    <span class="project-badge">Product Design</span>
-    <div class="project-title">Alignr — AI Internship Matching Platform</div>
-  </div>
-  <div class="project-body">
-    <p class="project-desc">Designed an AI platform generating skill-based tailored resumes and evaluating resume-to-job alignment during FSU's Innovation Hub × AWS 24-Hour Design Sprint.</p>
-    <div class="project-chips"><span class="chip">AWS Kiro</span><span class="chip">HTML</span><span class="chip">Six Sigma Methodologies</span></div>
-    <div class="project-link" style="display: block; width: 100%;">
-      <div>Innovation Hub × AWS</div>
-      <div><em>Feb 2026</em></div>
-      <div>→ Explore Project</div>
-    </div>
-  </div>
-</div>
-
 <!-- Stirling Engine — Analysis, CAD & Fabrication -->
 <div class="project-card featured" onclick="openDetail('detail-stirling')">
   <div class="project-header" style="background-image: url('Images/Stirling Engine/STR_1.png');">
     <div class="project-num">05</div>
-    <span class="project-badge">⭐ Lead Project</span>
+    <span class="project-badge">ME Tools Lab</span>
     <div class="project-title">Stirling Engine — Analysis, CAD & Fabrication</div>
   </div>
   <div class="project-body">
@@ -1206,7 +6549,7 @@
 <!-- CNT Composite Research — HPMI / NASA US-COMP -->
 <div class="project-card" onclick="openDetail('detail-hpmi')">
   <div class="project-header" style="background-image: url('https://images.unsplash.com/photo-1507668077129-56e32842fceb?auto=format&fit=crop&w=600&q=80');">
-    <div class="project-num">08</div>
+    <div class="project-num">07</div>
     <span class="project-badge">NASA Research</span>
     <div class="project-title">CNT Composite Research — HPMI / NASA US-COMP</div>
   </div>
@@ -1224,7 +6567,7 @@
 <!-- 3D Bioprinting Synthesis -->
 <div class="project-card" onclick="openDetail('detail-bioprinting')">
   <div class="project-header" style="background-image: url('https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=600&q=80');">
-    <div class="project-num">09</div>
+    <div class="project-num">08</div>
     <span class="project-badge">Biomedical Research</span>
     <div class="project-title">3D Bioprinting Synthesis</div>
   </div>
@@ -1255,6 +6598,41 @@
     <div class="exp-category fade-up">
       <div class="exp-section-title">Engineering & Research</div>
       <div class="exp-expanded-wrap">
+
+        <div class="exp-card">
+  <div class="exp-logo">
+    <img src="Images/Logos/EUREKA.png"
+         alt="FAMU-FSU Department of Mechanical and Aerospace Engineering Logo"
+         class="exp-logo-img"
+         style="transform: scale(1.0.8);">
+  </div>
+  <div class="exp-info">
+    <div class="exp-role">EUREKA Undergraduate Research Fellow</div>
+    <div class="exp-org">
+      FAMU-FSU College of Engineering | Department of Mechanical and Aerospace Engineering
+    </div>
+    <div class="exp-date">
+      <em>November 2026 – Present</em><br>Tallahassee, FL
+    </div>
+    <ul class="exp-bullets">
+      <li>Conduct undergraduate research at the Interdisciplinary Research
+          and Commercialization Building (IRCB) under Dr. Shreyas Balachandran
+          and Dr. Mehrdad Kiani, investigating magnetic-field processing
+          and characterization of metastable titanium- and iron-based alloys</li>
+      <li>Perform metallographic specimen preparation through sample
+          mounting, mechanical grinding, and sequential diamond polishing
+          to produce high-quality surfaces for microscopic characterization
+          and microstructural analysis</li>
+      <li>Investigate structural adhesive bonding between glass fiber-
+          and carbon fiber-reinforced composite substrates, evaluating
+          candidate adhesives, material properties, and interfacial
+          bonding mechanisms</li>
+      <li>Support experimental planning, specimen fabrication, and
+          materials characterization to investigate relationships between
+          manufacturing processes, microstructure, and mechanical performance</li>
+    </ul>
+  </div>
+</div>
 
         <div class="exp-card">
     <div class="exp-logo">
@@ -1434,7 +6812,7 @@
     
     <div class="contact-links">
       <a href="mailto:benslewis1@gmail.com" target="_blank" class="contact-link">✉ Email Me</a>
-      <a href="ME Resume - Benjamin Lewis.pdf" target="_blank" class="contact-link">📄 View Resume</a>
+      <a href="MAE Undergraduate Resume - Benjamin Lewis.pdf" target="_blank" class="contact-link">📄 View Resume</a>
       <a href="https://www.linkedin.com/in/bl-benjamin-lewis/" target="_blank" class="contact-link">LinkedIn</a>
     </div>
   </div>

@@ -1,0 +1,615 @@
+<!-- ========================================== -->
+<!-- 02: SPRING-ASSISTED ACTIVE SUSPENSION -->
+<!-- ========================================== -->
+<div class="detail-page" id="detail-active-suspension">
+  <div class="detail-topbar">
+    <button class="detail-back" onclick="closeDetail()">← Back to Portfolio</button>
+    <span class="detail-title-bar">Spring-Assisted Active Suspension</span>
+    <div class="detail-nav-arrows">
+      <a class="detail-arrow-btn" onclick="openDetail('detail-biomech-brain')">← Prev</a>
+      <a class="detail-arrow-btn" onclick="openDetail('detail-braille-printer')">Next →</a>
+    </div>
+  </div>
+
+  <div class="detail-hero">
+    <div class="detail-inner">
+      <span class="detail-badge">Dynamic Systems</span>
+      <div class="detail-name">Spring-Assisted Active Suspension</div>
+      <div class="detail-meta">Dynamics I · Jul 2026 – Aug 2026</div>
+      <div class="detail-chip-row">
+        <span class="detail-chip">Dynamics</span>
+        <span class="detail-chip">MATLAB</span>
+        <span class="detail-chip">Mechanical Design</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="detail-body">
+
+    <h3>Problem Statement</h3>
+    <p>
+      Vehicle suspension systems allow relative motion between the chassis
+      and wheels. Understanding how the chassis moves during vehicle
+      operation is essential to studying ride height and suspension response.
+      Our project investigated the following research question:
+    </p>
+    <p>
+      <strong>What is the measurable change in the chassis height as the car
+      undergoes translational motion?</strong>
+    </p>
+    <p>
+      To investigate this question, our team constructed a spring-assisted
+      K'NEX vehicle, characterized its geometry and mass, conducted physical
+      motion tests, and developed a computational model in MATLAB.
+    </p>
+
+    <h3>Project Motivation</h3>
+    <p>
+      As part of our Dynamics I course, we sought to apply principles of
+      <strong>translational and rotational motion, rigid-body dynamics,
+      spring forces, and numerical integration</strong> to a physical
+      vehicle model. The project connected mathematical modeling with
+      hands-on assembly, dimensional measurements, and experimental
+      observation of suspension behavior.
+    </p>
+
+    <h3>Target Audience</h3>
+    <p>
+      This project is intended for mechanical engineering students,
+      educators, and engineers interested in automotive suspension systems,
+      vehicle dynamics, and computational modeling. The scaled prototype
+      serves as an educational platform for exploring mechanical response
+      and the relationship between physical measurements and numerical models.
+    </p>
+
+    <h3>Design, Analysis, and Testing</h3>
+
+    <h4>Mechanical Design and Prototype Construction</h4>
+    <p>
+      The vehicle was assembled using K'NEX rods, connectors, wheels, and
+      spring-supported linkages. The spring assemblies were positioned
+      between the wheel assembly and the chassis to accommodate relative
+      vertical motion. The modular construction allowed our team to
+      investigate the suspension geometry before completing the vehicle.
+    </p>
+
+    <figure>
+      <img src="Images/Spring Assisted Suspension/Spring_Configuration.webp"
+           alt="Early K'NEX spring-supported wheel and chassis assembly"
+           loading="lazy"
+           style="width:100%; max-width:420px; display:block;
+                  margin:1.5rem auto; border-radius:8px;">
+      <figcaption>
+        <strong>Figure 1: Initial Suspension Assembly.</strong><br>
+        Early-stage wheel and chassis assembly showing the spring-supported
+        linkages and modular structural design.
+      </figcaption>
+    </figure>
+
+    <h4>Dimensional and Mass Characterization</h4>
+    <p>
+      Physical measurements were collected using a digital caliper,
+      a ruler, and a laboratory scale. The measurements documented
+      the dimensions and mass of the prototype and provided a basis
+      for developing the mathematical model.
+    </p>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+        <img src="Images/Spring Assisted Suspension/Caliper.webp"
+             alt="Digital caliper displaying a dimension of 75.53 millimeters"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                    background:#FFFFFF; border-radius:8px;
+                    border:1px solid #C8BBC0;">
+        <figcaption>
+          <strong>Figure 2: Dimensional Measurement.</strong><br>
+          Digital calipers were used to characterize the prototype geometry.
+          The displayed measurement is 75.53 mm.
+        </figcaption>
+      </figure>
+
+      <figure style="margin:0;">
+        <img src="Images/Spring Assisted Suspension/Chassis_Height.webp"
+             alt="Side view of K'NEX chassis positioned beside a vertical ruler"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                    background:#FFFFFF; border-radius:8px;
+                    border:1px solid #C8BBC0;">
+        <figcaption>
+          <strong>Figure 3: Chassis Height Measurement.</strong><br>
+          A stationary vertical ruler provided a visual reference for
+          observing the chassis height during testing.
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <div class="brain-photo-grid">
+
+      <figure style="margin:0;">
+        <img src="Images/Spring Assisted Suspension/Mass.webp"
+             alt="K'NEX vehicle on a laboratory scale displaying 0.2980 kilograms"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                    background:#FFFFFF; border-radius:8px;
+                    border:1px solid #C8BBC0;">
+        <figcaption>
+          <strong>Figure 4: Prototype Mass Characterization.</strong><br>
+          The photographed assembly recorded a mass of 0.2980 kg
+          using an OHAUS laboratory scale.
+        </figcaption>
+      </figure>
+
+      <figure style="margin:0;">
+        <img src="Images/Spring Assisted Suspension/Model_Development.webp"
+             alt="Laptop displaying an earlier dynamics model under development"
+             loading="lazy"
+             style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                    background:#FFFFFF; border-radius:8px;
+                    border:1px solid #C8BBC0;">
+        <figcaption>
+          <strong>Figure 5: Mathematical Model Development.</strong><br>
+          Earlier development of the dynamic system model, including
+          geometric parameters, mass properties, and motion variables.
+        </figcaption>
+      </figure>
+
+    </div>
+
+
+    <h4>System Geometry and Free-Body Diagrams</h4>
+    <p>
+      Our team developed a simplified quarter-vehicle model and used
+      free-body diagrams to establish the system boundaries, identify
+      the forces acting on the chassis and wheel, and formulate the
+      governing equations of motion. The original diagrams below are
+      extracted from our group presentation.
+    </p>
+
+    <div class="brain-photo-grid">
+      <figure style="margin:0;">
+        <a href="Images/Spring Assisted Suspension/FBD_Geometry.png" target="_blank" rel="noopener noreferrer">
+          <img src="Images/Spring Assisted Suspension/FBD_Geometry.png"
+               alt="System geometry and coordinate definitions" loading="lazy"
+               style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                      background:#1D1D1A; border-radius:8px;
+                      border:1px solid #C8BBC0;">
+        </a>
+        <figcaption>
+          <strong>Figure 6: System Geometry And Coordinate Definitions.</strong><br>
+          Original model geometry showing the chassis, wheel, two inclined springs, and reference coordinates for horizontal and vertical motion.
+        </figcaption>
+      </figure>
+
+      <figure style="margin:0;">
+        <a href="Images/Spring Assisted Suspension/FBD_Complete_System.png" target="_blank" rel="noopener noreferrer">
+          <img src="Images/Spring Assisted Suspension/FBD_Complete_System.png"
+               alt="Complete system free-body diagram" loading="lazy"
+               style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                      background:#1D1D1A; border-radius:8px;
+                      border:1px solid #C8BBC0;">
+        </a>
+        <figcaption>
+          <strong>Figure 7: Complete System Free-Body Diagram.</strong><br>
+          Combined system diagram illustrating the applied horizontal force, chassis and wheel weights, ground reaction, and friction.
+        </figcaption>
+      </figure>
+    </div>
+
+    <div class="brain-photo-grid">
+      <figure style="margin:0;">
+        <a href="Images/Spring Assisted Suspension/FBD_Chassis.png" target="_blank" rel="noopener noreferrer">
+          <img src="Images/Spring Assisted Suspension/FBD_Chassis.png"
+               alt="Chassis free-body diagram" loading="lazy"
+               style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                      background:#1D1D1A; border-radius:8px;
+                      border:1px solid #C8BBC0;">
+        </a>
+        <figcaption>
+          <strong>Figure 8: Chassis Free-Body Diagram.</strong><br>
+          Isolated chassis with its weight, applied horizontal force, and the forces transmitted by the two springs.
+        </figcaption>
+      </figure>
+
+      <figure style="margin:0;">
+        <a href="Images/Spring Assisted Suspension/FBD_Wheel.png" target="_blank" rel="noopener noreferrer">
+          <img src="Images/Spring Assisted Suspension/FBD_Wheel.png"
+               alt="Wheel free-body diagram" loading="lazy"
+               style="width:100%; aspect-ratio:4/3; object-fit:contain;
+                      background:#1D1D1A; border-radius:8px;
+                      border:1px solid #C8BBC0;">
+        </a>
+        <figcaption>
+          <strong>Figure 9: Wheel Free-Body Diagram.</strong><br>
+          Isolated wheel showing the spring forces, wheel weight, ground normal force, and friction.
+        </figcaption>
+      </figure>
+    </div>
+    <p style="font-size:0.9rem;">
+      Select any diagram to view it at a larger size.
+    </p>
+
+    <h4>Mathematical Modeling and MATLAB Implementation</h4>
+    <p>
+      The MATLAB model represents the motion of a sprung chassis and a
+      rolling wheel using a system of ordinary differential equations.
+      The six states describe horizontal position and velocity, vertical
+      chassis-center position and velocity, and wheel angle and angular
+      velocity. The equations account for gravity, the vertical component
+      of the spring forces, a stiff compression stop, a prescribed
+      horizontal force, and a rolling constraint.
+    </p>
+
+    <p>
+      The primary response variable is the change in chassis height
+      relative to its initial position:
+    </p>
+
+    <p style="text-align:center; font-size:1.15rem; margin:1.5rem auto;">
+      <strong>&Delta;h(t) = y<sub>d</sub>(t) &minus; y<sub>d</sub>(0)</strong>
+    </p>
+
+    <p>
+      The vertical force balance and horizontal equation implemented
+      in the supplied MATLAB solver can be expressed as:
+    </p>
+
+    <p style="text-align:center; font-size:1.1rem; margin:1rem auto;">
+      <strong>
+        m<sub>C</sub> ÿ<sub>d</sub> =
+        F<sub>spring,y</sub> + F<sub>stop</sub> &minus; m<sub>C</sub>g
+      </strong>
+    </p>
+    <p style="text-align:center; font-size:1.1rem; margin:1rem auto;">
+      <strong>
+        m<sub>C</sub> ẍ = F<sub>C</sub>
+      </strong>
+    </p>
+
+    <h4>Simulation Parameters</h4>
+    <p>
+      The following parameters are taken from the MATLAB files
+      called by <code>suspensionMain.m</code>.
+    </p>
+
+    <div style="overflow-x:auto; margin:1rem 0;">
+      <table style="width:100%; border-collapse:collapse; text-align:left;">
+        <thead>
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:8px;">Parameter</th>
+            <th style="padding:8px;">Model Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Chassis mass</td><td style="padding:8px;">0.322 kg</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Wheel radius</td><td style="padding:8px;">22.575 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Natural spring length</td><td style="padding:8px;">35 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Spring stiffness</td><td style="padding:8px;">293.44 N/m</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Chassis body height</td><td style="padding:8px;">123.825 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Horizontal spring attachment offset</td><td style="padding:8px;">23.9 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Prescribed horizontal force</td><td style="padding:8px;">0.02405 N</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Simulation duration</td><td style="padding:8px;">2 s</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>
+      The model mass differs from the scale reading in Figure 4.
+      Earlier modeling files also use different parameter values;
+      the values above correspond specifically to the supplied MATLAB
+      implementation and should not be interpreted as a single set of
+      experimentally verified measurements.
+    </p>
+
+    <h4>MATLAB Source Code</h4>
+    <p>
+      The main program loads the system parameters, establishes the initial
+      conditions, and numerically integrates the equations of motion using
+      MATLAB's <strong>ode45</strong> solver. The full source files are
+      included in Supporting Resources and References.
+    </p>
+
+    <pre style="border:1px solid #C8BBC0; border-radius:8px;
+                background:#F6F4F5; padding:1rem; overflow-x:auto;
+                font-size:0.85rem; color:#292329;"><code>% Excerpt from suspensionMain.m
+params = suspensionParams();
+
+x0 = 0;
+dx0 = 0;
+yd0 = 0.035*sind(47) + params.rW + params.h_c/2;
+dyd0 = 0;
+theta0 = 0;
+dtheta0 = 0;
+
+q0 = [x0; dx0; yd0; dyd0; theta0; dtheta0];
+tspan = [0 2];
+
+[t,q] = ode45(@(t,q)suspensionEOM(t,q,params), ...
+              tspan, q0);</code></pre>
+
+    <h4>Experimental Testing</h4>
+    <p>
+      The assembled vehicle was translated across a laboratory test surface
+      while carrying a K'NEX box. A fixed vertical ruler provided a
+      reference for observing the chassis during motion. The video
+      recordings document two test runs and the physical response of the
+      spring-supported assembly.
+    </p>
+
+    <div class="brain-photo-grid">
+      <figure style="margin:0;">
+        <video controls preload="metadata" playsinline
+               style="width:100%; max-width:300px; display:block;
+                      margin:0 auto; border-radius:8px; background:#000;">
+          <source src="Videos/Spring Assisted Suspension/Test_1.mp4"
+                  type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <figcaption>
+          <strong>Video 1: Translational Motion Test.</strong><br>
+          Side-view recording of the loaded vehicle moving past
+          the stationary measurement reference.
+        </figcaption>
+      </figure>
+
+      <figure style="margin:0;">
+        <video controls preload="metadata" playsinline
+               style="width:100%; max-width:300px; display:block;
+                      margin:0 auto; border-radius:8px; background:#000;">
+          <source src="Videos/Spring Assisted Suspension/Test_2.mp4"
+                  type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <figcaption>
+          <strong>Video 2: Additional Suspension Test.</strong><br>
+          A second recording of the vehicle in motion, documenting the
+          spring-supported chassis and its movement relative to the ruler.
+        </figcaption>
+      </figure>
+    </div>
+
+    <h4>Computational Results</h4>
+    <p>
+      Our original MATLAB plots show the response of the quarter-vehicle
+      model over two seconds. The chassis-center height oscillates between
+      approximately 0.080 m and 0.110 m, corresponding to a predicted
+      peak-to-trough change of approximately <strong>30 mm</strong>.
+      Horizontal velocity increases approximately linearly, while
+      horizontal acceleration remains constant.
+    </p>
+
+    <figure>
+      <a href="Images/Spring Assisted Suspension/Original_MATLAB_Plots.png"
+         target="_blank" rel="noopener noreferrer">
+        <img src="Images/Spring Assisted Suspension/Original_MATLAB_Plots.png"
+             alt="Original MATLAB plots from the group presentation showing chassis height, vertical acceleration, horizontal velocity, and horizontal acceleration"
+             loading="lazy"
+             style="width:100%; max-width:850px; display:block;
+                    margin:1.5rem auto; border-radius:8px;
+                    border:1px solid #C8BBC0;">
+      </a>
+      <figcaption>
+        <strong>Figure 10: Original MATLAB Simulation Results.</strong><br>
+        Four plots presented by our team documenting the simulated
+        vehicle motion. Select the image to view the original plots
+        at a larger size.
+      </figcaption>
+    </figure>
+
+    <h4>Supplementary Numerical Reconstruction</h4>
+    <p>
+      The supplied MATLAB equations were independently reconstructed and
+      integrated numerically to reproduce the intended plots. These
+      results describe the <strong>simulated</strong> chassis-center
+      position rather than a displacement measured from the test videos.
+      Although the approximate height range agrees with the group's
+      original plot, the oscillation timing and acceleration peaks
+      differ; the reconstructed output is not identical to the presentation.
+    </p>
+
+    <figure>
+      <img src="Images/Spring Assisted Suspension/Chassis_Height_Plot.png"
+           alt="Simulation of chassis height change over two seconds, with a maximum downward displacement of 30.50 millimeters"
+           loading="lazy"
+           style="width:100%; max-width:800px; display:block;
+                  margin:1.5rem auto; border-radius:8px;
+                  border:1px solid #C8BBC0;">
+      <figcaption>
+        <strong>Figure 11: Predicted Change in Chassis Height.</strong><br>
+        Numerically reconstructed displacement relative to the initial
+        chassis-center height. The largest sampled downward displacement
+        is approximately 30.50 mm during the two-second simulation.
+      </figcaption>
+    </figure>
+
+    <div style="overflow-x:auto; margin:1rem 0;">
+      <table style="width:100%; border-collapse:collapse; text-align:left;">
+        <thead>
+          <tr style="border-bottom:2px solid #C8BBC0;">
+            <th style="padding:8px;">Simulated Response</th>
+            <th style="padding:8px;">Value</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Initial chassis-center height</td><td style="padding:8px;">110.08 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Minimum chassis-center height</td><td style="padding:8px;">79.58 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;"><strong>Maximum downward change</strong></td><td style="padding:8px;"><strong>30.50 mm</strong></td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Horizontal displacement at 2 s</td><td style="padding:8px;">149.38 mm</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Horizontal velocity at 2 s</td><td style="padding:8px;">0.149 m/s</td></tr>
+          <tr style="border-bottom:1px solid #C8BBC0;"><td style="padding:8px;">Horizontal acceleration</td><td style="padding:8px;">0.0747 m/s²</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <figure>
+      <img src="Images/Spring Assisted Suspension/Dynamics_Plots.png"
+           alt="Four model plots of chassis height, vertical acceleration, horizontal velocity and horizontal acceleration"
+           loading="lazy"
+           style="width:100%; max-width:850px; display:block;
+                  margin:1.5rem auto; border-radius:8px;
+                  border:1px solid #C8BBC0;">
+      <figcaption>
+        <strong>Figure 12: Dynamic Response Plots.</strong><br>
+        Reconstruction of the four plots defined in the MATLAB main script,
+        showing absolute chassis-center height, vertical acceleration,
+        horizontal velocity, and horizontal acceleration.
+      </figcaption>
+    </figure>
+
+    <h4>Dynamic Model Animation</h4>
+
+    <figure>
+      <video controls preload="metadata" playsinline
+             style="width:100%; max-width:650px;
+                    display:block; margin:1.5rem auto;
+                    border-radius:8px;">
+        <source src="Videos/Spring Assisted Suspension/Model_Animation.mp4"
+                type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+      <figcaption>
+        <strong>Video 3: Numerical Suspension Model Animation.</strong><br>
+        Reconstructed animation of the MATLAB equations showing chassis
+        motion, rolling wheel position, spring geometry, and the
+        corresponding change in chassis height. The visualization uses
+        flat ground to match the equations of motion.
+      </figcaption>
+    </figure>
+
+    <h4>Results and Discussion</h4>
+    <p>
+      The simulated chassis exhibited repeated vertical oscillations
+      while translating horizontally. However, the supplied equations
+      do not couple the prescribed horizontal force to the vertical
+      dynamics, and no damping term is included. Although the original
+      MATLAB animation depicts a 10 mm bump, the equations of motion
+      hold the wheel height constant.
+    </p>
+    <p>
+      Consequently, the predicted 30.50 mm downward displacement
+      characterizes the model response to its initial conditions,
+      gravity, springs, and compression stop. It does not establish that
+      translation itself caused the vertical displacement. The recorded
+      experiments demonstrate prototype motion; quantitative validation
+      would require extracting chassis height from the video frames and
+      comparing those measured values with a consistent simulation model.
+    </p>
+
+    <h3>Final Design</h3>
+    <p>
+      The completed prototype consisted of a four-wheel K'NEX vehicle
+      chassis with spring-assisted wheel assemblies. Its modular design
+      provided a physical platform for dimensional characterization,
+      motion testing, and the development of a simplified dynamic model.
+      The physical prototype demonstrates spring-assisted suspension
+      behavior; a powered, closed-loop vertical suspension actuator was
+      not documented in the supplied project materials.
+    </p>
+
+    <figure>
+      <img src="Images/Spring Assisted Suspension/Final_Assembly.webp"
+           alt="Completed four-wheel K'NEX vehicle with spring-supported chassis on a laboratory bench"
+           loading="lazy"
+           style="width:100%; max-width:750px; display:block;
+                  margin:1.5rem auto; border-radius:8px;">
+      <figcaption>
+        <strong>Figure 13: Final Spring-Assisted Suspension Prototype.</strong><br>
+        Completed vehicle assembly illustrating the chassis structure,
+        wheel assemblies, and integrated mechanical springs used in
+        experimental testing.
+      </figcaption>
+    </figure>
+
+
+    <h4>Final Results and Project Takeaways</h4>
+    <p>
+      The project demonstrated the value of combining physical
+      prototyping, free-body diagrams, and numerical simulation
+      to investigate suspension dynamics. The original MATLAB model
+      predicted a vertical chassis-height range of approximately 30 mm,
+      but a corresponding experimental displacement was not quantified
+      in the supplied presentation. Our team identified the following
+      considerations when assessing model accuracy:
+    </p>
+    <ul>
+      <li><strong>Scaling:</strong> The dimensions and mass of a scaled prototype significantly influence its dynamic response.</li>
+      <li><strong>System boundaries:</strong> The choice of a simplified quarter-vehicle system influences the assumptions and resulting equations of motion.</li>
+      <li><strong>Initial equilibrium:</strong> The system should be brought to equilibrium before applying an external load.</li>
+      <li><strong>Model validation:</strong> Computer simulations must be evaluated against physical experiments rather than assumed to reproduce real behavior.</li>
+    </ul>
+
+    <h4>Future Improvements</h4>
+    <ul>
+      <li>Model one-half of the vehicle instead of one-quarter.</li>
+      <li>Investigate a larger or heavier wheel.</li>
+      <li>Optimize the spring stiffness for the vehicle configuration.</li>
+      <li>Improve damping to reduce unwanted oscillations.</li>
+      <li>Use a smooth, curved ramp to excite the suspension rather than relying on a momentary horizontal pushing force.</li>
+    </ul>
+
+    <h4>Final Project Presentation</h4>
+    <p>
+      The following Canva presentation summarizes our research
+      question, system geometry, free-body diagrams, MATLAB animation
+      and plots, experimental testing, conclusions, and proposed
+      design improvements.
+    </p>
+
+    <figure>
+      <video controls preload="metadata" playsinline
+             poster="Images/Spring Assisted Suspension/Presentation_Cover.jpg"
+             style="width:100%; max-width:800px;
+                    display:block; margin:1.5rem auto;
+                    border-radius:8px;">
+        <source src="Videos/Spring Assisted Suspension/Parallel Spring Suspension Dynamics.mp4"
+                type="video/mp4">
+        Your browser does not support HTML5 video.
+      </video>
+      <figcaption>
+        <strong>Video 4: Parallel Spring Suspension Dynamics — Project Presentation.</strong><br>
+        Final group presentation prepared by Jubei Matthiesen,
+        Lorena Ramirez, and Benjamin Lewis, documenting the
+        development, modeling, testing, and evaluation of the
+        spring-assisted suspension system.
+      </figcaption>
+    </figure>
+
+    <h3>Supporting Resources and References</h3>
+
+    <h4>MATLAB and MotionGenesis Source Files</h4>
+    <p>
+      The original computational resources are available below for
+      reviewing the system parameters, equations of motion, numerical
+      solution, and animation.
+    </p>
+
+    <ul>
+      <li><a href="Documents/Spring Assisted Suspension/MATLAB_Source_Files.zip" download>Download the Complete MATLAB and MotionGenesis Source Files (.zip)</a></li>
+      <li><a href="Documents/Spring Assisted Suspension/suspensionMain.m" download>MATLAB Main Program (.m)</a></li>
+      <li><a href="Documents/Spring Assisted Suspension/suspensionParams.m" download>System Parameters (.m)</a></li>
+      <li><a href="Documents/Spring Assisted Suspension/suspensionEOM.m" download>Equations of Motion (.m)</a></li>
+      <li><a href="Documents/Spring Assisted Suspension/animate_suspension.m" download>MATLAB Animation Script (.m)</a></li>
+      <li><a href="Documents/Spring Assisted Suspension/suspensionMG.txt" target="_blank" rel="noopener noreferrer">MotionGenesis Model (.txt)</a></li>
+    </ul>
+
+    <h4>Reconstructed Numerical Results</h4>
+    <p>
+      The Python reproduction script and numerical data document how
+      the plots and flat-ground animation on this page were generated
+      from the supplied MATLAB equations.
+    </p>
+    <ul>
+      <li><a href="Documents/Spring Assisted Suspension/Reconstructed_Model_Results.csv" download>Numerical Results (.csv)</a></li>
+      <li><a href="Documents/Spring Assisted Suspension/reproduce_model.py" download>Numerical Reproduction Script (.py)</a></li>
+    </ul>
+
+    <h4>Project Presentation</h4>
+    <p>
+      <a href="Videos/Spring Assisted Suspension/Parallel Spring Suspension Dynamics.mp4"
+         download>Download the Complete Canva Project Presentation (.mp4)</a>
+    </p>
+
+  </div>
+</div>

@@ -1,0 +1,40 @@
+ELBOW ACTUATED ARM — MATERIALS AND FABRICATION SUMMARY
+
+Project kit inventory (available options, not as-built quantities)
+
+Tensioner screws | 4 each: #4 × ¾″; #6 × 1″; #8 × 1¼″ (pan-head Phillips sheet-metal screws) | Adjust and secure tendon lines.
+Palm screws | 15 each: #4 × ⅜″; #6 × ½″; #8 × ⅝″ (countersunk Phillips wood screws) | Fasten palm components.
+Tendon cords | 16 ft of 80 lb-rated braided fishing line; 10 ft each of 1.0 mm and 2.0 mm flexible cord | Transmit tension and support the finger-return mechanism.
+Elastic bands | 100 each: ¼″ and 5/16″ extra-heavy non-latex dental bands | Provide elastic return.
+Firm foam padding | 12″ × 6″ sheet; ⅛″ thick, self-adhesive | Cushion the user-contact surfaces.
+Gel fingertip grips | 10 size-3 gel fingertip grips | Improve contact and grip.
+Hook-and-loop straps | 2 straps, 12″ × 1″, with buckles; additional straps noted for the arm | Retain and secure the device.
+
+Additional materials considered (not confirmed installed)
+
+Internal lining | Polyurethane rubber sheet or tear-resistant EVA foam, 12″ × 12″ × ⅛″ | Evaluate cushioning and fit.
+Pivot hardware | Stainless-steel precision shoulder screws; candidate shoulder diameters 7/32″ or 3/16″, ⅜″ shoulder length | Evaluate joint fit and smooth rotation.
+Retaining hardware | Thin-profile zinc-plated steel nylon-insert locknuts; candidate 8-32 thread, 11/64″ or 3/16″ height | Evaluate secure, low-profile retention; check compatibility with actual screws.
+Tendon material | Braided UHMWPE line or the kit’s 80 lb-rated braided fishing line; compression sleeves considered | Compare line strength, flexibility and termination.
+Grip material | Rubber fingertip grips; silicone rubber sheet (6″ × 6″ × 1/16″), rubber coating, or polyurethane alternatives | Evaluate contact friction and fit.
+
+Documented print settings
+
+Material | Generic PLA
+Printer | Prusa CORE One
+Nozzle diameter | 0.4 mm
+Layer height / preset | 0.20 mm BALANCED
+Perimeters | 3
+Top solid layers | 3
+Infill | 35%, honeycomb
+Support material | Automatic snug supports; keep tendon passages clear
+
+Estimated print times from job filenames
+
+Black Mk2 wide forearm | 2 h 47 min
+Red wide cuff | 1 h 36 min
+Red fingers and pins | 2 h
+Red palm | 2 h 39 min
+Total estimated print time | 9 h 2 min
+
+These historical project notes are provided for portfolio documentation, not instructions for fitting or clinical use.

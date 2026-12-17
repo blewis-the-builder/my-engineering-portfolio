@@ -1,0 +1,18 @@
+**Ensure material is set to generic PLA and PRUSA Core One printer
+*Start w/ 0.20mm BALANCED system preset and enter expert mode (top right) then modify the following settings
+
+Layers and perimeters:
+-Vertical shells:
+--Perimeters: 3
+
+-Horizontal shells
+--Solid layers (Top): 3
+
+Infill
+-Infill
+--Fill Density: 35%
+--Fill Pattern: Honeycomb
+
+Make sure to generate support material (select auto generate) use snug (leave as is)
+After slicing ensure no supports generated in tendon (fishing line) through holes. If it does you have to use paint support 
+and mark where it cannot generate supports manually 

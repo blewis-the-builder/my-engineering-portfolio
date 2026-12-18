@@ -310,13 +310,48 @@
   .cert-org { font-size: 0.78rem; color: rgba(255,255,255,0.45); }
 
   /* ── CONTACT ── */
-  #contact { background: var(--off-white); }
-  .contact-inner { max-width: 640px; margin: 0 auto; text-align: center; }
-  .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
-  .contact-link { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.75rem 1.5rem; border-radius: var(--radius); font-weight: 600; font-size: 0.9rem; text-decoration: none; transition: all var(--transition); border: 1.5px solid var(--gray-300); color: var(--garnet-dk); }
-  .contact-link:hover { background: var(--garnet); color: var(--white); border-color: var(--garnet); }
-  .contact-link.primary { background: var(--garnet); color: var(--white); border-color: var(--garnet); }
-  .contact-link.primary:hover { background: var(--gold); border-color: var(--gold); color: var(--garnet-dk); }
+
+#contact {
+    background: var(--off-white);
+}
+
+.contact-inner {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.contact-link {
+    background: #782F40;
+    color: #FFFFFF;
+    border: 1.5px solid #782F40;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.2s ease;
+}
+
+.contact-link:hover {
+    background: #5A1F2E;
+    color: #FFFFFF;
+    border-color: #5A1F2E;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(120, 47, 64, 0.25);
+}
 
   footer { background: var(--garnet-dk); color: rgba(255,255,255,0.4); text-align: center; padding: 1.5rem 2rem; font-size: 0.8rem; }
   footer a { color: var(--gold); text-decoration: none; }
